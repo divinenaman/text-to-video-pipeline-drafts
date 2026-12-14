@@ -1,0 +1,62 @@
+[
+ {
+  "slug": "chai-thief-v53",
+  "title": "The Chai Thief",
+  "idea_id": "72deea29-0d82-4e87-a653-2f373e7ca156",
+  "version": 53,
+  "stage": 9,
+  "shots": 7,
+  "tags": [
+   "lottie-gen"
+  ],
+  "thumb": "drafts/chai-thief-v53/assets/svg-72deea29-0d82-4e87-a653-2f373e7ca156.53-shot_1.png"
+ },
+ {
+  "slug": "frozen-sea-v1",
+  "title": "The Frozen Sea",
+  "idea_id": "c7e08be9-a1c0-4746-ae98-8b9b2a6d70fd",
+  "version": 1,
+  "stage": 3,
+  "shots": 4,
+  "tags": [
+   "img-gen"
+  ],
+  "thumb": "drafts/frozen-sea-v1/assets/d04f5fee-c7e9-4c6a-b3dd-ca46dc194d4f_openai_batch.png"
+ },
+ {
+  "slug": "match-the-spin-v58",
+  "title": "Match the Spin",
+  "idea_id": "72deea29-0d82-4e87-a653-2f373e7ca156",
+  "version": 58,
+  "stage": 3,
+  "shots": 15,
+  "tags": [
+   "img-gen"
+  ],
+  "thumb": "drafts/match-the-spin-v58/assets/e482419c-0ff3-4e08-ad3b-1b91aac09f7e_openai_batch.png"
+ },
+ {
+  "slug": "match-the-spin-v60",
+  "title": "Match the Spin II",
+  "idea_id": "72deea29-0d82-4e87-a653-2f373e7ca156",
+  "version": 60,
+  "stage": 2,
+  "shots": 22,
+  "tags": [
+   "img-gen"
+  ],
+  "thumb": "drafts/match-the-spin-v60/assets/d600a3cc-89ac-4337-b53a-3911146ae3a0_openai_batch.png"
+ },
+ {
+  "slug": "ten-minutes-or-free-v55",
+  "title": "10 Minutes or Free",
+  "idea_id": "72deea29-0d82-4e87-a653-2f373e7ca156",
+  "version": 55,
+  "stage": 9,
+  "shots": 50,
+  "tags": [
+   "img-gen"
+  ],
+  "thumb": "drafts/ten-minutes-or-free-v55/assets/b7122027-df8d-4260-8c75-8a499cadd9ff_openai_batch.png"
+ }
+]

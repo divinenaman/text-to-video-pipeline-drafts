@@ -1,0 +1,24 @@
+{
+ "idea_id": "72deea29-0d82-4e87-a653-2f373e7ca156",
+ "title": "Match the Spin II",
+ "story": "Match the Spin. One continuous camera move through a docking zone a few hundred metres across: a battered freighter, the Marlowe (a stubby, scarred hull with four orange thruster pods and a wide curved cockpit viewport), and a huge derelict ring station tumbling end over end after a reactor fault, trailing debris. Aboard the station is salvage worth a year's rent. To dock, the crew must roll the whole ship to match the station's spin. The camera moves freely outside and inside, gliding through the viewport glass between them.\nCrew: VIK, the pilot, a lanky man in his early thirties with messy dark hair over his forehead, light stubble, half-closed amused eyes and a worn olive-brown flight jacket with a faded shoulder patch, always slouched. ANA, the engineer, a woman in her late twenties with dark hair shaved short on the sides in an undercut and a longer messy top, small ear studs, a grease smudge on her cheek and a dark teal work shirt with rolled sleeves.\n1. Outside, wide: the ring station tumbles against the stars, shedding debris; the tiny Marlowe creeps towards it, thrusters pulsing.\n2. The camera dives along the Marlowe's hull past a flaring thruster pod as a chunk of debris tumbles past, and glides through the viewport into the cockpit.\n3. Close on Ana's eyes, the tumbling station reflected in them. ANA: \"It's spinning at sixty-eight RPM.\"\n4. The camera whips to Vik, slouched, one hand on the stick. VIK: \"Then we spin at sixty-eight.\"\n5. Ana's hands fly over the console, warning lights strobing red. ANA: \"The manual says that's impossible.\"\n6. Vik pushes the throttle forward with a lazy smile. VIK: \"The manual's never been late on rent.\"\n7. The camera slides back out through the viewport as all four thruster pods ignite: outside, the Marlowe begins to corkscrew, rolling faster and faster, debris whipping past.\n8. Wide, outside: the Marlowe's roll matches the station's spin. The two giants turn in perfect sync while the stars wheel around them. Silence.\n9. Back through the glass: a coffee cup floats free in the cockpit, its coffee drifting out as a wobbling sphere. ANA: \"If this fails, we die broke.\" VIK: \"Broke I'm used to.\"\n10. Outside, the camera races along the station's docking ring as it lines up with the Marlowe's nose; huge mechanical clamp arms swing in and close, one, two, three, with bursts of sparks.\n11. Inside, the coffee sphere splashes onto Vik's cheek. A beat. ANA: \"...Show-off.\"\n12. Vik wipes his face with the smallest grin. VIK: \"Somebody has to be.\" The camera pulls back out through the viewport and far away: the two ships locked together, spinning as one against the stars.",
+ "content_type": "viral short form social media content",
+ "guidance": "Detailed anime illustration with crisp, clean ink linework and fine detail. Flat cel shading with hard-edged, graphic shadow shapes: strong directional light carves every surface into sharply divided lit and shadow planes, with sliced and dappled light patterns falling across faces, clothing and machinery for depth. High contrast between warm light and deep cool shadow, rich but grounded colour, cinematic composition. The camera floats weightlessly through one continuous move. No readable text, logos or signboard words.",
+ "use_character_refs": true,
+ "auto_voices": true,
+ "use_image_grid": true,
+ "upscale_grid_crops": false,
+ "judge_grids": true,
+ "judge_images": false,
+ "image_engine": "openai_batch/gpt-image-2",
+ "duration": 55,
+ "stop_at_stage": 3,
+ "web_research": false,
+ "keyframe_story": true,
+ "gen_video": false,
+ "one_take": true,
+ "style_reference_urls": [
+  "http://localhost:9100/baasha-assets/images/3751c5d1-dc2c-4a5f-b97f-c34999d3a210_styleref_pin_1.jpg"
+ ],
+ "version_id": 60
+}

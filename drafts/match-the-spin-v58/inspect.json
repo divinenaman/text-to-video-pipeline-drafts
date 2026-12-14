@@ -1,0 +1,622 @@
+{
+ "cast": [
+  {
+   "description": "Signature: short undercut, rolled sleeves, grease on her hands. A woman in her late twenties, the engineer: dark hair shaved short on the sides in an undercut with a longer messy top falling over one eye, small dark studs in her ear, sharp focused eyes, a grease smudge on her cheek, a dark teal work shirt with the sleeves rolled up, grease on her hands and forearms.",
+   "image": "drafts/match-the-spin-v58/assets/5f9034e2-47b8-43f3-9145-952cb912b83e_ref_Ana.png",
+   "name": "Ana",
+   "prompt": "Art medium: Late-1990s hand-drawn cel animation for a jazz-noir space western: confident ink linework with varied line weight, flat cel shading with hard shadow shapes, slightly grainy film texture and gentle halation, muted teal, steel and amber palette cut by red warning light, lived-in battered machinery, cinematic widescreen-style compositions in a vertical frame. Not photoreal, not 3D CGI, not chibi. Draw the character in exactly this medium. Signature: short undercut, rolled sleeves, grease on her hands. A woman in her late twenties, the engineer: dark hair shaved short on the sides in an undercut with a longer messy top falling over one eye, small dark studs in her ear, sharp focused eyes, a grease smudge on her cheek, a dark teal work shirt with the sleeves rolled up, grease on her hands and forearms.  Apparent age: 35 years old - show that age honestly in skin, hair and eyes. Straight, front-facing, head-and-shoulders portrait: subject centered, looking directly at the viewer, neutral calm expression, plain uncluttered background, even soft lighting, full visible detail of face, hairstyle, garments and ornaments. No action pose, no environment, no other figures in frame. No text, logos, lettering or brand names anywhere on the subject or clothing.",
+   "refs": []
+  },
+  {
+   "description": "Signature: messy dark hair, worn flight jacket. A lanky man in his early thirties, the pilot: dark messy hair falling across his forehead, light stubble, half-closed amused eyes, a relaxed slouch, a worn olive-brown flight jacket with a faded patch on the shoulder over a plain shirt.",
+   "image": "drafts/match-the-spin-v58/assets/ab442de1-f16a-49ac-9e1b-a8372e83dcf0_ref_Vik.png",
+   "name": "Vik",
+   "prompt": "Art medium: Late-1990s hand-drawn cel animation for a jazz-noir space western: confident ink linework with varied line weight, flat cel shading with hard shadow shapes, slightly grainy film texture and gentle halation, muted teal, steel and amber palette cut by red warning light, lived-in battered machinery, cinematic widescreen-style compositions in a vertical frame. Not photoreal, not 3D CGI, not chibi. Draw the character in exactly this medium. Signature: messy dark hair, worn flight jacket. A lanky man in his early thirties, the pilot: dark messy hair falling across his forehead, light stubble, half-closed amused eyes, a relaxed slouch, a worn olive-brown flight jacket with a faded patch on the shoulder over a plain shirt.  Apparent age: 40 years old - show that age honestly in skin, hair and eyes. Straight, front-facing, head-and-shoulders portrait: subject centered, looking directly at the viewer, neutral calm expression, plain uncluttered background, even soft lighting, full visible detail of face, hairstyle, garments and ornaments. No action pose, no environment, no other figures in frame. No text, logos, lettering or brand names anywhere on the subject or clothing.",
+   "refs": []
+  }
+ ],
+ "engine": "openai_batch/gpt-image-2",
+ "errors": {},
+ "grids": [
+  {
+   "grid": "drafts/match-the-spin-v58/assets/e482419c-0ff3-4e08-ad3b-1b91aac09f7e_openai_batch.png",
+   "index": 0,
+   "prompt": "Art medium: Late-1990s hand-drawn cel animation for a jazz-noir space western: confident ink linework with varied line weight, flat cel shading with hard shadow shapes, slightly grainy film texture and gentle halation, muted teal, steel and amber palette cut by red warning light, lived-in battered machinery, cinematic widescreen-style compositions in a vertical frame. Not photoreal, not 3D CGI, not chibi. Draw the character in exactly this medium. ### NARRATIVE ARC GENERATION PROTOCOL\nGenerate a grid representing a continuous cinematic sequence that captures a substantive visual arc. The panels must be usable as keyframes for a 1-minute video take.\n\n### SPATIAL & COMPOSITION CONSTRAINTS (CRITICAL):\n1. **SPATIAL ANCHORING & FREE CAMERA**: The panels represent different cinematic camera setups (Wide Establishing Shot, Over-The-Shoulder, Reverse Angle, Close-Up) within highly detailed physical spaces. If multiple panels share the same Location description, you MUST maintain perfect architectural geometry, furniture placement, and lighting continuity for that room across those panels, even as the camera spins 180 degrees or changes angles. Treat the room like a fixed 3D render.\n2. **OBJECT PERMANENCE & PROPS (CRITICAL)**: DO NOT invent large furniture (like tables, desks, or thrones) unless explicitly requested in the prompt. Do not randomly add them mid-scene.\n3. **DEPTH & PERSPECTIVE**: Ensure foreground and background elements align with the location description. Maintain realistic scale. No giant floating heads over tiny backgrounds. \n4. **WARDROBE & POSTURE**: You MUST strictly lock each character's clothing, hairstyle, and physical build across ALL panels. Characters MUST maintain realistic anatomical postures.\n5. **DYNAMIC CROWDS (NO CLONES)**: NEVER use collective nouns like 'group of people' or 'crowd'. Specify the exact number of background extras (e.g., 'three people'), their exact relative positions, diverse facial features, distinct clothing, eye direction, and expressions. DO NOT copy-paste identical clones.\n6. **NO SPLIT SCREENS**: Each panel MUST be a single cinematic frame. ABSOLUTELY NO diagonal split-screens, comic-book dividers, or in-panel collages.\n7. **REFERENCE MULTIPLEXING**: You will receive multiple Character References. You MUST strictly isolate each character's identity to the specific panel they are mentioned in. DO NOT bleed or merge different character faces/clothes together. NEVER create deformed compositions.\n8. **CHARACTER CONTINUITY & NAMING**: Enclose character names in brackets with explicit referential metadata describing their current state (e.g., '[John, sitting on the left side of the room, looking angry]'). If a character reappears in a later panel within the same location, explicitly lock their position (e.g., if seated in panel 1, they must still be seated in panel 3). Characters must not magically disappear when the camera moves between panels.\n9. **OPTICAL CLARITY (CRITICAL)**: Photograph every panel with deep focus, as on a large-format cinema camera stopped down: the background architecture, steps, water, horizon and light sources are crisp and fully resolved, never smeared, melted or mushy. Every face in frame - including small, distant or background figures - has clearly drawn, symmetric eyes, a correct nose and mouth, and correct hands. Low light means dark and grainy, never blurry. Depth of field follows the lens: in wide shots everything is in focus; when the subject is close to the camera, the faces and the subject stay crisp while the distant background softens with gentle lens blur and soft bokeh on lights, giving real depth (softened, never smeared or melted).\n10. **PANEL FORMAT**: The canvas is 9:16. Split it into exactly the requested panels with thin black borders; every panel is itself a vertical 9:16 frame, and nothing crosses a border.\n11. **PHYSICS**: Obey gravity and real cause and effect in every panel. Water, smoke, sparks and light come from a visible source in the frame (water pours from hands or a vessel and falls downward; light comes from the lamp, fire or sky shown); nothing streams in from outside the frame, floats, or glows without a source. Bodies keep real weight, contact and scale; one water depth per person. When a description states its world's physics (e.g. Mars low gravity: a pour falls in a slower, taller, longer arc), draw that physics clearly. Props carry no readable printed words.\n12. **ACTING**: Every face acts the emotion of its moment as the description and dialogue imply: show it in the eyes, brows, mouth, jaw, posture and hands (wide eyes and clenched jaw under strain, a tight controlled smirk, sweat, white knuckles). Calm characters show control under pressure, not a portrait pose. Faces are never the reference sheet's neutral expression or a default half-smile.\n13. **SCALE & DEPTH**: Draw true relative size. A huge structure (a station, a ship, a city) reads huge: only part of it fits the frame, it runs past the edges, and small details (windows, lights, figures) show its scale; never a small toy floating close by. Layer every frame into foreground, middle ground and background. Choose the lens for the space: a wide-angle lens inside rooms and cockpits so they read as real spaces, a long lens outside so distant giants tower and compress.\n14. **BREATHING ROOM**: Frame each panel at the shot size its description asks for and vary the sizes across the grid; wide and establishing frames leave open negative space around the subject. Not every panel is a tight close-up.\n15. **LIGHT & DEPTH CUES (anti-flat)**: Every panel must read as 3D space, not a flat illustration: (a) one motivated key light with a clear direction whose cast shadows fall consistently on faces, bodies and surfaces; (b) rim or bounce light and value contrast separating the subject from the background; (c) a foreground element partly covering the subject, with middle and far layers behind; (d) a deliberate camera height (low, high, top-down) with visible perspective lines and foreshortening; (e) falloff with distance (far things hazier, simpler, lighter or darker); (f) a scale cue and focus falloff behind close subjects.\n16. **COMPOSITION & READABILITY**: (a) value hierarchy: the brightest, highest-contrast spot sits on the subject's face or the key action, and the rest of the frame is quieter; squint at the panel and the eye still lands there first; (b) warm/cool contrast from the light sources themselves (a warm interior against cold space, an amber lamp with cool starlight fill), never a uniform tint; (c) the 180-degree rule: each character keeps their screen side and facing direction across panels and eyelines meet; (d) every pose reads as a clear silhouette, with arms and hands apart from the torso and props, never tangled; (e) detail and the sharpest edges concentrate at the focal point and simplify elsewhere; (f) composition uses leading lines (rails, spokes, corridors) and frames within frames (viewports, hatches) to point at the subject.\n\n### PROGRESSIVE ARC LOGIC:\n1. **SUBSTANTIVE MOVEMENT**: Each panel represents a clear, progressive step in the narrative action or cinematic camera movement.\n2. **CONTINUOUS FLOW**: The subject's trajectory across the grid must be logical and continuous.\n\n### SUBJECT & CONTEXT:\n1. **VISUAL DNA**: Maintain strict character identity.\n2. **CONTEXT PRESERVATION**: Restate era in EVERY frame prompt. No pronouns.\n\nDescriptions of narrative arc frames:\n\nPanel 1: EXTREME CLOSE-UP. Exactly 1 person in frame: Ana; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Establishing Location: Cockpit of the freighter Marlowe, a battered interstellar vessel. The interior is cramped and dim, dominated by dark metal panels and a cluttered console. A wide curved viewport takes up the rear section. Lighting is practical and gritty, with cool blue exterior light leaking in and red warning lamps providing harsh internal glows. The space feels lived-in and functional, with worn switches and instruments. [ANA] (filling the vertical frame, cropped from just above the hairline to just below the shoulders) eyes wide and alert, reflecting the derelict ring station tumbling in her pupils. Cool blue exterior light from frame right; dim red warning lamps pulse from behind her. The background is the dark, crowded cockpit interior, rendered in flat cel shading with hard shadow shapes. Generous negative space above her head.\nPanel 2: OVER-THE-SHOULDER. Exactly 1 person in frame: Ana; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [ANA] remains in frame at frame left, her dark silhouette against the viewport. Beyond the scratched glass, the ring station cartwheels past, its broken sections rotating end over end. The camera drifts sideways over her shoulder in a smooth, weightless arc. Low warm instrument light glows below; cool blue space light comes from the viewport. The background is composed in flat cel shading.\nPanel 3: CLOSE-UP. Exactly 1 person in frame: Vik; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [VIK] (slouched in the pilot seat, lanky frame relaxed) face calm and deadpan, eyes fixed forward beneath a faint reflection of the tumbling station. The cluttered console surrounds him, warning lamps blinking red. He does not look at Ana. The background is the dim cockpit interior.\nPanel 4: CLOSE-UP. Exactly 1 person in frame: Ana; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [ANA] (visible partly above her arm, tense, tightened lips, alert eyes) fingers press among worn switches. Red warning lights strobe across her knuckles. The floating coffee sphere drifts behind her. Blue exterior light holds at frame right. The console glows warm below. Late-1990s hand-drawn cel animation for a jazz-noir space western: confident ink linework with varied line weight, flat cel shading with hard shadow shapes, slightly grainy film texture and gentle halation, muted teal, steel and amber palette cut by red warning light, lived-in battered machinery, cinematic widescreen-style compositions in a vertical frame. Not photoreal, not 3D CGI, not chibi. ONE TAKE: the panels are consecutive moments of one continuous camera move; keep the people, costumes, ship, props and light identical across panels, only the camera position and framing change. Arrange the image as a strict 2x2 grid where each of the four panels is a vertically-oriented 9:16 frame, separated by thin black border\nReferences:\nInput image 1 to be used as Character Reference - use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes. only.\nInput image 2 to be used as Character Reference - use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes. only.",
+   "refs": [
+    {
+     "n": 1,
+     "name": "use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes.",
+     "role": "Character Reference - use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes.",
+     "type": "character",
+     "url": "drafts/match-the-spin-v58/assets/5f9034e2-47b8-43f3-9145-952cb912b83e_ref_Ana.png"
+    },
+    {
+     "n": 2,
+     "name": "use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes.",
+     "role": "Character Reference - use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes.",
+     "type": "character",
+     "url": "drafts/match-the-spin-v58/assets/ab442de1-f16a-49ac-9e1b-a8372e83dcf0_ref_Vik.png"
+    }
+   ],
+   "shots": [
+    1,
+    4
+   ]
+  },
+  {
+   "grid": "drafts/match-the-spin-v58/assets/6af3499a-c971-4345-bc31-49d9ac437640_openai_batch.png",
+   "index": 1,
+   "prompt": "Art medium: Late-1990s hand-drawn cel animation for a jazz-noir space western: confident ink linework with varied line weight, flat cel shading with hard shadow shapes, slightly grainy film texture and gentle halation, muted teal, steel and amber palette cut by red warning light, lived-in battered machinery, cinematic widescreen-style compositions in a vertical frame. Not photoreal, not 3D CGI, not chibi. Draw the character in exactly this medium. ### NARRATIVE ARC GENERATION PROTOCOL\nGenerate a grid representing a continuous cinematic sequence that captures a substantive visual arc. The panels must be usable as keyframes for a 1-minute video take.\n\n### SPATIAL & COMPOSITION CONSTRAINTS (CRITICAL):\n1. **SPATIAL ANCHORING & FREE CAMERA**: The panels represent different cinematic camera setups (Wide Establishing Shot, Over-The-Shoulder, Reverse Angle, Close-Up) within highly detailed physical spaces. If multiple panels share the same Location description, you MUST maintain perfect architectural geometry, furniture placement, and lighting continuity for that room across those panels, even as the camera spins 180 degrees or changes angles. Treat the room like a fixed 3D render.\n2. **OBJECT PERMANENCE & PROPS (CRITICAL)**: DO NOT invent large furniture (like tables, desks, or thrones) unless explicitly requested in the prompt. Do not randomly add them mid-scene.\n3. **DEPTH & PERSPECTIVE**: Ensure foreground and background elements align with the location description. Maintain realistic scale. No giant floating heads over tiny backgrounds. \n4. **WARDROBE & POSTURE**: You MUST strictly lock each character's clothing, hairstyle, and physical build across ALL panels. Characters MUST maintain realistic anatomical postures.\n5. **DYNAMIC CROWDS (NO CLONES)**: NEVER use collective nouns like 'group of people' or 'crowd'. Specify the exact number of background extras (e.g., 'three people'), their exact relative positions, diverse facial features, distinct clothing, eye direction, and expressions. DO NOT copy-paste identical clones.\n6. **NO SPLIT SCREENS**: Each panel MUST be a single cinematic frame. ABSOLUTELY NO diagonal split-screens, comic-book dividers, or in-panel collages.\n7. **REFERENCE MULTIPLEXING**: You will receive multiple Character References. You MUST strictly isolate each character's identity to the specific panel they are mentioned in. DO NOT bleed or merge different character faces/clothes together. NEVER create deformed compositions.\n8. **CHARACTER CONTINUITY & NAMING**: Enclose character names in brackets with explicit referential metadata describing their current state (e.g., '[John, sitting on the left side of the room, looking angry]'). If a character reappears in a later panel within the same location, explicitly lock their position (e.g., if seated in panel 1, they must still be seated in panel 3). Characters must not magically disappear when the camera moves between panels.\n9. **OPTICAL CLARITY (CRITICAL)**: Photograph every panel with deep focus, as on a large-format cinema camera stopped down: the background architecture, steps, water, horizon and light sources are crisp and fully resolved, never smeared, melted or mushy. Every face in frame - including small, distant or background figures - has clearly drawn, symmetric eyes, a correct nose and mouth, and correct hands. Low light means dark and grainy, never blurry. Depth of field follows the lens: in wide shots everything is in focus; when the subject is close to the camera, the faces and the subject stay crisp while the distant background softens with gentle lens blur and soft bokeh on lights, giving real depth (softened, never smeared or melted).\n10. **PANEL FORMAT**: The canvas is 9:16. Split it into exactly the requested panels with thin black borders; every panel is itself a vertical 9:16 frame, and nothing crosses a border.\n11. **PHYSICS**: Obey gravity and real cause and effect in every panel. Water, smoke, sparks and light come from a visible source in the frame (water pours from hands or a vessel and falls downward; light comes from the lamp, fire or sky shown); nothing streams in from outside the frame, floats, or glows without a source. Bodies keep real weight, contact and scale; one water depth per person. When a description states its world's physics (e.g. Mars low gravity: a pour falls in a slower, taller, longer arc), draw that physics clearly. Props carry no readable printed words.\n12. **ACTING**: Every face acts the emotion of its moment as the description and dialogue imply: show it in the eyes, brows, mouth, jaw, posture and hands (wide eyes and clenched jaw under strain, a tight controlled smirk, sweat, white knuckles). Calm characters show control under pressure, not a portrait pose. Faces are never the reference sheet's neutral expression or a default half-smile.\n13. **SCALE & DEPTH**: Draw true relative size. A huge structure (a station, a ship, a city) reads huge: only part of it fits the frame, it runs past the edges, and small details (windows, lights, figures) show its scale; never a small toy floating close by. Layer every frame into foreground, middle ground and background. Choose the lens for the space: a wide-angle lens inside rooms and cockpits so they read as real spaces, a long lens outside so distant giants tower and compress.\n14. **BREATHING ROOM**: Frame each panel at the shot size its description asks for and vary the sizes across the grid; wide and establishing frames leave open negative space around the subject. Not every panel is a tight close-up.\n15. **LIGHT & DEPTH CUES (anti-flat)**: Every panel must read as 3D space, not a flat illustration: (a) one motivated key light with a clear direction whose cast shadows fall consistently on faces, bodies and surfaces; (b) rim or bounce light and value contrast separating the subject from the background; (c) a foreground element partly covering the subject, with middle and far layers behind; (d) a deliberate camera height (low, high, top-down) with visible perspective lines and foreshortening; (e) falloff with distance (far things hazier, simpler, lighter or darker); (f) a scale cue and focus falloff behind close subjects.\n16. **COMPOSITION & READABILITY**: (a) value hierarchy: the brightest, highest-contrast spot sits on the subject's face or the key action, and the rest of the frame is quieter; squint at the panel and the eye still lands there first; (b) warm/cool contrast from the light sources themselves (a warm interior against cold space, an amber lamp with cool starlight fill), never a uniform tint; (c) the 180-degree rule: each character keeps their screen side and facing direction across panels and eyelines meet; (d) every pose reads as a clear silhouette, with arms and hands apart from the torso and props, never tangled; (e) detail and the sharpest edges concentrate at the focal point and simplify elsewhere; (f) composition uses leading lines (rails, spokes, corridors) and frames within frames (viewports, hatches) to point at the subject.\n\n### PROGRESSIVE ARC LOGIC:\n1. **SUBSTANTIVE MOVEMENT**: Each panel represents a clear, progressive step in the narrative action or cinematic camera movement.\n2. **CONTINUOUS FLOW**: The subject's trajectory across the grid must be logical and continuous.\n\n### SUBJECT & CONTEXT:\n1. **VISUAL DNA**: Maintain strict character identity.\n2. **CONTEXT PRESERVATION**: Restate era in EVERY frame prompt. No pronouns.\n\nDescriptions of narrative arc frames:\n\nPanel 1: WIDE. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. The entire cockpit comes into view: two battered seats, the wide curved viewport, the cluttered console, and red warning lights strobing around both occupants. VIK remains slouched with one hand on the stick. ANA turns from the side console toward him, one hand poised above its switches. Outside, the stars begin to stretch into short arcs as the Marlowe rolls. The whole scene is composed in cinematic widescreen-style within the vertical frame.\nPanel 2: CLOSE-UP. Exactly 1 person in frame: Ana; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [ANA] (wary, level stare) watches from the background. The cup turns slowly in midair. Its dark coffee escapes the rim and gathers into a wobbling translucent sphere beside it. Blue exterior light holds at frame right, and the console glows warm below. VIK remains seated beyond her.\nPanel 3: CLOSE-UP. Exactly 1 person in frame: Vik; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [VIK] (calm, deadpan) seated beyond ANA. Her fingers press among worn switches. Red warning lights strobe across her knuckles. Her face is partly visible above her arm, composed but tense, with tightened lips and alert eyes. The floating coffee sphere drifts behind her, its surface rippling.\nPanel 4: OVER-THE-SHOULDER. Exactly 2 people in frame: Ana, Vik; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [ANA] and [VIK] in the wide cockpit view. The camera orbits a coffee cup floating near the console. The cup turns slowly. Blue exterior light and warm console glow. The stars stretch into arcs outside. The scene resolves in flat cel shading with hard shadow shapes. Late-1990s hand-drawn cel animation for a jazz-noir space western: confident ink linework with varied line weight, flat cel shading with hard shadow shapes, slightly grainy film texture and gentle halation, muted teal, steel and amber palette cut by red warning light, lived-in battered machinery, cinematic widescreen-style compositions in a vertical frame. Not photoreal, not 3D CGI, not chibi. This grid will consists of scenes from 5 to 8 and is a direct continuation of the previous scenes. Refer to location, lighting, and characters as established in the references. ONE TAKE: the panels are consecutive moments of one continuous camera move; keep the people, costumes, ship, props and light identical across panels, only the camera position and framing change. Arrange the image as a strict 2x2 grid where each of the four panels is a vertically-oriented 9:16 frame, separated by thin black border\nReferences:\nInput image 1 to be used as Character Reference - use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes. only.\nInput image 2 to be used as Character Reference - use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes. only.\nInput image 3 to be used as Scene Reference - previous shots from scene 1 to 4 at LOC_1: match characters' faces and costumes, the location and the visual style; do NOT copy its framing or character positions - stage each new panel as its description says only.",
+   "refs": [
+    {
+     "n": 1,
+     "name": "use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes.",
+     "role": "Character Reference - use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes.",
+     "type": "character",
+     "url": "drafts/match-the-spin-v58/assets/5f9034e2-47b8-43f3-9145-952cb912b83e_ref_Ana.png"
+    },
+    {
+     "n": 2,
+     "name": "use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes.",
+     "role": "Character Reference - use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes.",
+     "type": "character",
+     "url": "drafts/match-the-spin-v58/assets/ab442de1-f16a-49ac-9e1b-a8372e83dcf0_ref_Vik.png"
+    },
+    {
+     "n": 3,
+     "name": "previous shots from scene 1 to 4 at LOC_1: match characters' faces and costumes, the location and the visual style; do NOT copy its framing or character positions - stage each new panel as its description says",
+     "role": "Scene Reference - previous shots from scene 1 to 4 at LOC_1: match characters' faces and costumes, the location and the visual style; do NOT copy its framing or character positions - stage each new panel as its description says",
+     "type": "scene",
+     "url": "drafts/match-the-spin-v58/assets/e482419c-0ff3-4e08-ad3b-1b91aac09f7e_openai_batch.png"
+    }
+   ],
+   "shots": [
+    5,
+    8
+   ]
+  },
+  {
+   "grid": "drafts/match-the-spin-v58/assets/378c2789-2f19-4c8e-b184-15ea36219725_openai_batch.png",
+   "index": 2,
+   "prompt": "Art medium: Late-1990s hand-drawn cel animation for a jazz-noir space western: confident ink linework with varied line weight, flat cel shading with hard shadow shapes, slightly grainy film texture and gentle halation, muted teal, steel and amber palette cut by red warning light, lived-in battered machinery, cinematic widescreen-style compositions in a vertical frame. Not photoreal, not 3D CGI, not chibi. Draw the character in exactly this medium. ### NARRATIVE ARC GENERATION PROTOCOL\nGenerate a grid representing a continuous cinematic sequence that captures a substantive visual arc. The panels must be usable as keyframes for a 1-minute video take.\n\n### SPATIAL & COMPOSITION CONSTRAINTS (CRITICAL):\n1. **SPATIAL ANCHORING & FREE CAMERA**: The panels represent different cinematic camera setups (Wide Establishing Shot, Over-The-Shoulder, Reverse Angle, Close-Up) within highly detailed physical spaces. If multiple panels share the same Location description, you MUST maintain perfect architectural geometry, furniture placement, and lighting continuity for that room across those panels, even as the camera spins 180 degrees or changes angles. Treat the room like a fixed 3D render.\n2. **OBJECT PERMANENCE & PROPS (CRITICAL)**: DO NOT invent large furniture (like tables, desks, or thrones) unless explicitly requested in the prompt. Do not randomly add them mid-scene.\n3. **DEPTH & PERSPECTIVE**: Ensure foreground and background elements align with the location description. Maintain realistic scale. No giant floating heads over tiny backgrounds. \n4. **WARDROBE & POSTURE**: You MUST strictly lock each character's clothing, hairstyle, and physical build across ALL panels. Characters MUST maintain realistic anatomical postures.\n5. **DYNAMIC CROWDS (NO CLONES)**: NEVER use collective nouns like 'group of people' or 'crowd'. Specify the exact number of background extras (e.g., 'three people'), their exact relative positions, diverse facial features, distinct clothing, eye direction, and expressions. DO NOT copy-paste identical clones.\n6. **NO SPLIT SCREENS**: Each panel MUST be a single cinematic frame. ABSOLUTELY NO diagonal split-screens, comic-book dividers, or in-panel collages.\n7. **REFERENCE MULTIPLEXING**: You will receive multiple Character References. You MUST strictly isolate each character's identity to the specific panel they are mentioned in. DO NOT bleed or merge different character faces/clothes together. NEVER create deformed compositions.\n8. **CHARACTER CONTINUITY & NAMING**: Enclose character names in brackets with explicit referential metadata describing their current state (e.g., '[John, sitting on the left side of the room, looking angry]'). If a character reappears in a later panel within the same location, explicitly lock their position (e.g., if seated in panel 1, they must still be seated in panel 3). Characters must not magically disappear when the camera moves between panels.\n9. **OPTICAL CLARITY (CRITICAL)**: Photograph every panel with deep focus, as on a large-format cinema camera stopped down: the background architecture, steps, water, horizon and light sources are crisp and fully resolved, never smeared, melted or mushy. Every face in frame - including small, distant or background figures - has clearly drawn, symmetric eyes, a correct nose and mouth, and correct hands. Low light means dark and grainy, never blurry. Depth of field follows the lens: in wide shots everything is in focus; when the subject is close to the camera, the faces and the subject stay crisp while the distant background softens with gentle lens blur and soft bokeh on lights, giving real depth (softened, never smeared or melted).\n10. **PANEL FORMAT**: The canvas is 9:16. Split it into exactly the requested panels with thin black borders; every panel is itself a vertical 9:16 frame, and nothing crosses a border.\n11. **PHYSICS**: Obey gravity and real cause and effect in every panel. Water, smoke, sparks and light come from a visible source in the frame (water pours from hands or a vessel and falls downward; light comes from the lamp, fire or sky shown); nothing streams in from outside the frame, floats, or glows without a source. Bodies keep real weight, contact and scale; one water depth per person. When a description states its world's physics (e.g. Mars low gravity: a pour falls in a slower, taller, longer arc), draw that physics clearly. Props carry no readable printed words.\n12. **ACTING**: Every face acts the emotion of its moment as the description and dialogue imply: show it in the eyes, brows, mouth, jaw, posture and hands (wide eyes and clenched jaw under strain, a tight controlled smirk, sweat, white knuckles). Calm characters show control under pressure, not a portrait pose. Faces are never the reference sheet's neutral expression or a default half-smile.\n13. **SCALE & DEPTH**: Draw true relative size. A huge structure (a station, a ship, a city) reads huge: only part of it fits the frame, it runs past the edges, and small details (windows, lights, figures) show its scale; never a small toy floating close by. Layer every frame into foreground, middle ground and background. Choose the lens for the space: a wide-angle lens inside rooms and cockpits so they read as real spaces, a long lens outside so distant giants tower and compress.\n14. **BREATHING ROOM**: Frame each panel at the shot size its description asks for and vary the sizes across the grid; wide and establishing frames leave open negative space around the subject. Not every panel is a tight close-up.\n15. **LIGHT & DEPTH CUES (anti-flat)**: Every panel must read as 3D space, not a flat illustration: (a) one motivated key light with a clear direction whose cast shadows fall consistently on faces, bodies and surfaces; (b) rim or bounce light and value contrast separating the subject from the background; (c) a foreground element partly covering the subject, with middle and far layers behind; (d) a deliberate camera height (low, high, top-down) with visible perspective lines and foreshortening; (e) falloff with distance (far things hazier, simpler, lighter or darker); (f) a scale cue and focus falloff behind close subjects.\n16. **COMPOSITION & READABILITY**: (a) value hierarchy: the brightest, highest-contrast spot sits on the subject's face or the key action, and the rest of the frame is quieter; squint at the panel and the eye still lands there first; (b) warm/cool contrast from the light sources themselves (a warm interior against cold space, an amber lamp with cool starlight fill), never a uniform tint; (c) the 180-degree rule: each character keeps their screen side and facing direction across panels and eyelines meet; (d) every pose reads as a clear silhouette, with arms and hands apart from the torso and props, never tangled; (e) detail and the sharpest edges concentrate at the focal point and simplify elsewhere; (f) composition uses leading lines (rails, spokes, corridors) and frames within frames (viewports, hatches) to point at the subject.\n\n### PROGRESSIVE ARC LOGIC:\n1. **SUBSTANTIVE MOVEMENT**: Each panel represents a clear, progressive step in the narrative action or cinematic camera movement.\n2. **CONTINUOUS FLOW**: The subject's trajectory across the grid must be logical and continuous.\n\n### SUBJECT & CONTEXT:\n1. **VISUAL DNA**: Maintain strict character identity.\n2. **CONTEXT PRESERVATION**: Restate era in EVERY frame prompt. No pronouns.\n\nDescriptions of narrative arc frames:\n\nPanel 1: EXTREME WIDE. Exactly 2 people in frame: Ana, Vik; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [Ana] (screen right, seated at console, gripping armrest, expression alert) and [Vik] (screen left, leaning back, relaxed) in the wide cockpit view. The derelict ring station hangs suddenly still beyond the curved viewport, its broken structure upright and readable. Outside, the stars wheel in complete circles around it. The cockpit warning lamps pulse red. The camera orbits a coffee cup floating near the console. The cup turns slowly. Blue exterior light and warm console glow. The stars stretch into arcs outside. The scene resolves in flat cel shading with hard shadow shapes. Generous headroom above heads. Deep focus keeps station and background sharp.\nPanel 2: EXTREME CLOSE-UP. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. The station’s docking ring swells from a distant shape to fill nearly the entire window. Its corroded metal rim slides slowly across the glass as the two vessels draw together. Blue exterior light sharpens along the cockpit’s curves; the console’s red reflections remain steady below. The viewport fills with the ring's metal structure. No characters in foreground.\nPanel 3: MEDIUM SHOT. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. Three clamp indicators sit in a recessed row beneath the console. The first turns green; the second follows; then the third. Red warning reflections remain around the panel, but the three green lamps stand clean and fixed. A loose cable sways gently beneath the console. The camera is positioned beneath the console looking up.\nPanel 4: TWO-SHOT. Exactly 2 people in frame: Vik, Ana; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [Vik] (screen left, chest-up frame, coffee beads on jaw and collar, eyes shifting toward Ana, smallest crease at mouth corner) and [Ana] (screen right, chest-up frame, lips slightly parted in restrained amusement, not moving). Both framed against the curved viewport. The floating coffee sphere reaches Vik and splashes onto his cheek, scattering beads across his jaw and collar. Deep focus: viewport and console remain readable behind them. Generous headroom above both subjects. Late-1990s hand-drawn cel animation for a jazz-noir space western: confident ink linework with varied line weight, flat cel shading with hard shadow shapes, slightly grainy film texture and gentle halation, muted teal, steel and amber palette cut by red warning light, lived-in battered machinery, cinematic widescreen-style compositions in a vertical frame. Not photoreal, not 3D CGI, not chibi. This grid will consists of scenes from 9 to 12 and is a direct continuation of the previous scenes. Refer to location, lighting, and characters as established in the references. ONE TAKE: the panels are consecutive moments of one continuous camera move; keep the people, costumes, ship, props and light identical across panels, only the camera position and framing change. Arrange the image as a strict 2x2 grid where each of the four panels is a vertically-oriented 9:16 frame, separated by thin black border\nReferences:\nInput image 1 to be used as Character Reference - use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes. only.\nInput image 2 to be used as Character Reference - use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes. only.\nInput image 3 to be used as Scene Reference - previous shots from scene 5 to 8 at LOC_1: match characters' faces and costumes, the location and the visual style; do NOT copy its framing or character positions - stage each new panel as its description says only.",
+   "refs": [
+    {
+     "n": 1,
+     "name": "use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes.",
+     "role": "Character Reference - use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes.",
+     "type": "character",
+     "url": "drafts/match-the-spin-v58/assets/5f9034e2-47b8-43f3-9145-952cb912b83e_ref_Ana.png"
+    },
+    {
+     "n": 2,
+     "name": "use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes.",
+     "role": "Character Reference - use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes.",
+     "type": "character",
+     "url": "drafts/match-the-spin-v58/assets/ab442de1-f16a-49ac-9e1b-a8372e83dcf0_ref_Vik.png"
+    },
+    {
+     "n": 3,
+     "name": "previous shots from scene 5 to 8 at LOC_1: match characters' faces and costumes, the location and the visual style; do NOT copy its framing or character positions - stage each new panel as its description says",
+     "role": "Scene Reference - previous shots from scene 5 to 8 at LOC_1: match characters' faces and costumes, the location and the visual style; do NOT copy its framing or character positions - stage each new panel as its description says",
+     "type": "scene",
+     "url": "drafts/match-the-spin-v58/assets/6af3499a-c971-4345-bc31-49d9ac437640_openai_batch.png"
+    }
+   ],
+   "shots": [
+    9,
+    12
+   ]
+  },
+  {
+   "grid": "drafts/match-the-spin-v58/assets/718dd611-7936-4198-ae4a-4042ad915d59_openai_batch.png",
+   "index": 3,
+   "prompt": "Art medium: Late-1990s hand-drawn cel animation for a jazz-noir space western: confident ink linework with varied line weight, flat cel shading with hard shadow shapes, slightly grainy film texture and gentle halation, muted teal, steel and amber palette cut by red warning light, lived-in battered machinery, cinematic widescreen-style compositions in a vertical frame. Not photoreal, not 3D CGI, not chibi. Draw the character in exactly this medium. ### NARRATIVE ARC GENERATION PROTOCOL\nGenerate a grid representing a continuous cinematic sequence that captures a substantive visual arc. The panels must be usable as keyframes for a 1-minute video take.\n\n### SPATIAL & COMPOSITION CONSTRAINTS (CRITICAL):\n1. **SPATIAL ANCHORING & FREE CAMERA**: The panels represent different cinematic camera setups (Wide Establishing Shot, Over-The-Shoulder, Reverse Angle, Close-Up) within highly detailed physical spaces. If multiple panels share the same Location description, you MUST maintain perfect architectural geometry, furniture placement, and lighting continuity for that room across those panels, even as the camera spins 180 degrees or changes angles. Treat the room like a fixed 3D render.\n2. **OBJECT PERMANENCE & PROPS (CRITICAL)**: DO NOT invent large furniture (like tables, desks, or thrones) unless explicitly requested in the prompt. Do not randomly add them mid-scene.\n3. **DEPTH & PERSPECTIVE**: Ensure foreground and background elements align with the location description. Maintain realistic scale. No giant floating heads over tiny backgrounds. \n4. **WARDROBE & POSTURE**: You MUST strictly lock each character's clothing, hairstyle, and physical build across ALL panels. Characters MUST maintain realistic anatomical postures.\n5. **DYNAMIC CROWDS (NO CLONES)**: NEVER use collective nouns like 'group of people' or 'crowd'. Specify the exact number of background extras (e.g., 'three people'), their exact relative positions, diverse facial features, distinct clothing, eye direction, and expressions. DO NOT copy-paste identical clones.\n6. **NO SPLIT SCREENS**: Each panel MUST be a single cinematic frame. ABSOLUTELY NO diagonal split-screens, comic-book dividers, or in-panel collages.\n7. **REFERENCE MULTIPLEXING**: You will receive multiple Character References. You MUST strictly isolate each character's identity to the specific panel they are mentioned in. DO NOT bleed or merge different character faces/clothes together. NEVER create deformed compositions.\n8. **CHARACTER CONTINUITY & NAMING**: Enclose character names in brackets with explicit referential metadata describing their current state (e.g., '[John, sitting on the left side of the room, looking angry]'). If a character reappears in a later panel within the same location, explicitly lock their position (e.g., if seated in panel 1, they must still be seated in panel 3). Characters must not magically disappear when the camera moves between panels.\n9. **OPTICAL CLARITY (CRITICAL)**: Photograph every panel with deep focus, as on a large-format cinema camera stopped down: the background architecture, steps, water, horizon and light sources are crisp and fully resolved, never smeared, melted or mushy. Every face in frame - including small, distant or background figures - has clearly drawn, symmetric eyes, a correct nose and mouth, and correct hands. Low light means dark and grainy, never blurry. Depth of field follows the lens: in wide shots everything is in focus; when the subject is close to the camera, the faces and the subject stay crisp while the distant background softens with gentle lens blur and soft bokeh on lights, giving real depth (softened, never smeared or melted).\n10. **PANEL FORMAT**: The canvas is 9:16. Split it into exactly the requested panels with thin black borders; every panel is itself a vertical 9:16 frame, and nothing crosses a border.\n11. **PHYSICS**: Obey gravity and real cause and effect in every panel. Water, smoke, sparks and light come from a visible source in the frame (water pours from hands or a vessel and falls downward; light comes from the lamp, fire or sky shown); nothing streams in from outside the frame, floats, or glows without a source. Bodies keep real weight, contact and scale; one water depth per person. When a description states its world's physics (e.g. Mars low gravity: a pour falls in a slower, taller, longer arc), draw that physics clearly. Props carry no readable printed words.\n12. **ACTING**: Every face acts the emotion of its moment as the description and dialogue imply: show it in the eyes, brows, mouth, jaw, posture and hands (wide eyes and clenched jaw under strain, a tight controlled smirk, sweat, white knuckles). Calm characters show control under pressure, not a portrait pose. Faces are never the reference sheet's neutral expression or a default half-smile.\n13. **SCALE & DEPTH**: Draw true relative size. A huge structure (a station, a ship, a city) reads huge: only part of it fits the frame, it runs past the edges, and small details (windows, lights, figures) show its scale; never a small toy floating close by. Layer every frame into foreground, middle ground and background. Choose the lens for the space: a wide-angle lens inside rooms and cockpits so they read as real spaces, a long lens outside so distant giants tower and compress.\n14. **BREATHING ROOM**: Frame each panel at the shot size its description asks for and vary the sizes across the grid; wide and establishing frames leave open negative space around the subject. Not every panel is a tight close-up.\n15. **LIGHT & DEPTH CUES (anti-flat)**: Every panel must read as 3D space, not a flat illustration: (a) one motivated key light with a clear direction whose cast shadows fall consistently on faces, bodies and surfaces; (b) rim or bounce light and value contrast separating the subject from the background; (c) a foreground element partly covering the subject, with middle and far layers behind; (d) a deliberate camera height (low, high, top-down) with visible perspective lines and foreshortening; (e) falloff with distance (far things hazier, simpler, lighter or darker); (f) a scale cue and focus falloff behind close subjects.\n16. **COMPOSITION & READABILITY**: (a) value hierarchy: the brightest, highest-contrast spot sits on the subject's face or the key action, and the rest of the frame is quieter; squint at the panel and the eye still lands there first; (b) warm/cool contrast from the light sources themselves (a warm interior against cold space, an amber lamp with cool starlight fill), never a uniform tint; (c) the 180-degree rule: each character keeps their screen side and facing direction across panels and eyelines meet; (d) every pose reads as a clear silhouette, with arms and hands apart from the torso and props, never tangled; (e) detail and the sharpest edges concentrate at the focal point and simplify elsewhere; (f) composition uses leading lines (rails, spokes, corridors) and frames within frames (viewports, hatches) to point at the subject.\n\n### PROGRESSIVE ARC LOGIC:\n1. **SUBSTANTIVE MOVEMENT**: Each panel represents a clear, progressive step in the narrative action or cinematic camera movement.\n2. **CONTINUOUS FLOW**: The subject's trajectory across the grid must be logical and continuous.\n\n### SUBJECT & CONTEXT:\n1. **VISUAL DNA**: Maintain strict character identity.\n2. **CONTEXT PRESERVATION**: Restate era in EVERY frame prompt. No pronouns.\n\nDescriptions of narrative arc frames:\n\nPanel 1: CLOSE-UP. Exactly 1 person in frame: Vik; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [Vik] (extreme close-up, face crop from just above hairline to just below shoulders, gripping the console edge, dry grin settling at corner of mouth, eyes locked on Ana). No Ana in frame. The red warning lamps cast harsh shadows across his cheek. Deep focus maintains the blurred viewport background behind the extreme crop. Late-1990s hand-drawn cel animation for a jazz-noir space western: confident ink linework with varied line weight, flat cel shading with hard shadow shapes, slightly grainy film texture and gentle halation, muted teal, steel and amber palette cut by red warning light, lived-in battered machinery, cinematic widescreen-style compositions in a vertical frame. Not photoreal, not 3D CGI, not chibi. This grid will consists of scenes from 13 to 13 and is a direct continuation of the previous scenes. Refer to location, lighting, and characters as established in the references. ONE TAKE: the panels are consecutive moments of one continuous camera move; keep the people, costumes, ship, props and light identical across panels, only the camera position and framing change. Generate ONE single frame only, rendered as a standalone vertically-oriented 9:16 cinematic panel. Keep the look of the preceding panels - same faces, costumes, location, visual medium, palette, color grading and rendering quality - but compose a NEW shot: camera setup, character positions, actions and lighting changes exactly as this panel's description states. Never repeat the previous frame's composition.\nReferences:\nInput image 1 to be used as Character Reference - use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes. only.\nInput image 2 to be used as Character Reference - use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes. only.\nInput image 3 to be used as Scene Reference - previous shots from scene 9 to 12 at LOC_1: match characters' faces and costumes, the location and the visual style; do NOT copy its framing or character positions - stage each new panel as its description says only.",
+   "refs": [
+    {
+     "n": 1,
+     "name": "use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes.",
+     "role": "Character Reference - use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes.",
+     "type": "character",
+     "url": "drafts/match-the-spin-v58/assets/5f9034e2-47b8-43f3-9145-952cb912b83e_ref_Ana.png"
+    },
+    {
+     "n": 2,
+     "name": "use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes.",
+     "role": "Character Reference - use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes.",
+     "type": "character",
+     "url": "drafts/match-the-spin-v58/assets/ab442de1-f16a-49ac-9e1b-a8372e83dcf0_ref_Vik.png"
+    },
+    {
+     "n": 3,
+     "name": "previous shots from scene 9 to 12 at LOC_1: match characters' faces and costumes, the location and the visual style; do NOT copy its framing or character positions - stage each new panel as its description says",
+     "role": "Scene Reference - previous shots from scene 9 to 12 at LOC_1: match characters' faces and costumes, the location and the visual style; do NOT copy its framing or character positions - stage each new panel as its description says",
+     "type": "scene",
+     "url": "drafts/match-the-spin-v58/assets/378c2789-2f19-4c8e-b184-15ea36219725_openai_batch.png"
+    }
+   ],
+   "shots": [
+    13,
+    13
+   ]
+  },
+  {
+   "grid": "drafts/match-the-spin-v58/assets/4b577f1a-7b4e-43e9-95d3-b7f687c6d9e6_openai_batch.png",
+   "index": 4,
+   "prompt": "Art medium: Late-1990s hand-drawn cel animation for a jazz-noir space western: confident ink linework with varied line weight, flat cel shading with hard shadow shapes, slightly grainy film texture and gentle halation, muted teal, steel and amber palette cut by red warning light, lived-in battered machinery, cinematic widescreen-style compositions in a vertical frame. Not photoreal, not 3D CGI, not chibi. Draw the character in exactly this medium. ### NARRATIVE ARC GENERATION PROTOCOL\nGenerate a grid representing a continuous cinematic sequence that captures a substantive visual arc. The panels must be usable as keyframes for a 1-minute video take.\n\n### SPATIAL & COMPOSITION CONSTRAINTS (CRITICAL):\n1. **SPATIAL ANCHORING & FREE CAMERA**: The panels represent different cinematic camera setups (Wide Establishing Shot, Over-The-Shoulder, Reverse Angle, Close-Up) within highly detailed physical spaces. If multiple panels share the same Location description, you MUST maintain perfect architectural geometry, furniture placement, and lighting continuity for that room across those panels, even as the camera spins 180 degrees or changes angles. Treat the room like a fixed 3D render.\n2. **OBJECT PERMANENCE & PROPS (CRITICAL)**: DO NOT invent large furniture (like tables, desks, or thrones) unless explicitly requested in the prompt. Do not randomly add them mid-scene.\n3. **DEPTH & PERSPECTIVE**: Ensure foreground and background elements align with the location description. Maintain realistic scale. No giant floating heads over tiny backgrounds. \n4. **WARDROBE & POSTURE**: You MUST strictly lock each character's clothing, hairstyle, and physical build across ALL panels. Characters MUST maintain realistic anatomical postures.\n5. **DYNAMIC CROWDS (NO CLONES)**: NEVER use collective nouns like 'group of people' or 'crowd'. Specify the exact number of background extras (e.g., 'three people'), their exact relative positions, diverse facial features, distinct clothing, eye direction, and expressions. DO NOT copy-paste identical clones.\n6. **NO SPLIT SCREENS**: Each panel MUST be a single cinematic frame. ABSOLUTELY NO diagonal split-screens, comic-book dividers, or in-panel collages.\n7. **REFERENCE MULTIPLEXING**: You will receive multiple Character References. You MUST strictly isolate each character's identity to the specific panel they are mentioned in. DO NOT bleed or merge different character faces/clothes together. NEVER create deformed compositions.\n8. **CHARACTER CONTINUITY & NAMING**: Enclose character names in brackets with explicit referential metadata describing their current state (e.g., '[John, sitting on the left side of the room, looking angry]'). If a character reappears in a later panel within the same location, explicitly lock their position (e.g., if seated in panel 1, they must still be seated in panel 3). Characters must not magically disappear when the camera moves between panels.\n9. **OPTICAL CLARITY (CRITICAL)**: Photograph every panel with deep focus, as on a large-format cinema camera stopped down: the background architecture, steps, water, horizon and light sources are crisp and fully resolved, never smeared, melted or mushy. Every face in frame - including small, distant or background figures - has clearly drawn, symmetric eyes, a correct nose and mouth, and correct hands. Low light means dark and grainy, never blurry. Depth of field follows the lens: in wide shots everything is in focus; when the subject is close to the camera, the faces and the subject stay crisp while the distant background softens with gentle lens blur and soft bokeh on lights, giving real depth (softened, never smeared or melted).\n10. **PANEL FORMAT**: The canvas is 9:16. Split it into exactly the requested panels with thin black borders; every panel is itself a vertical 9:16 frame, and nothing crosses a border.\n11. **PHYSICS**: Obey gravity and real cause and effect in every panel. Water, smoke, sparks and light come from a visible source in the frame (water pours from hands or a vessel and falls downward; light comes from the lamp, fire or sky shown); nothing streams in from outside the frame, floats, or glows without a source. Bodies keep real weight, contact and scale; one water depth per person. When a description states its world's physics (e.g. Mars low gravity: a pour falls in a slower, taller, longer arc), draw that physics clearly. Props carry no readable printed words.\n12. **ACTING**: Every face acts the emotion of its moment as the description and dialogue imply: show it in the eyes, brows, mouth, jaw, posture and hands (wide eyes and clenched jaw under strain, a tight controlled smirk, sweat, white knuckles). Calm characters show control under pressure, not a portrait pose. Faces are never the reference sheet's neutral expression or a default half-smile.\n13. **SCALE & DEPTH**: Draw true relative size. A huge structure (a station, a ship, a city) reads huge: only part of it fits the frame, it runs past the edges, and small details (windows, lights, figures) show its scale; never a small toy floating close by. Layer every frame into foreground, middle ground and background. Choose the lens for the space: a wide-angle lens inside rooms and cockpits so they read as real spaces, a long lens outside so distant giants tower and compress.\n14. **BREATHING ROOM**: Frame each panel at the shot size its description asks for and vary the sizes across the grid; wide and establishing frames leave open negative space around the subject. Not every panel is a tight close-up.\n15. **LIGHT & DEPTH CUES (anti-flat)**: Every panel must read as 3D space, not a flat illustration: (a) one motivated key light with a clear direction whose cast shadows fall consistently on faces, bodies and surfaces; (b) rim or bounce light and value contrast separating the subject from the background; (c) a foreground element partly covering the subject, with middle and far layers behind; (d) a deliberate camera height (low, high, top-down) with visible perspective lines and foreshortening; (e) falloff with distance (far things hazier, simpler, lighter or darker); (f) a scale cue and focus falloff behind close subjects.\n16. **COMPOSITION & READABILITY**: (a) value hierarchy: the brightest, highest-contrast spot sits on the subject's face or the key action, and the rest of the frame is quieter; squint at the panel and the eye still lands there first; (b) warm/cool contrast from the light sources themselves (a warm interior against cold space, an amber lamp with cool starlight fill), never a uniform tint; (c) the 180-degree rule: each character keeps their screen side and facing direction across panels and eyelines meet; (d) every pose reads as a clear silhouette, with arms and hands apart from the torso and props, never tangled; (e) detail and the sharpest edges concentrate at the focal point and simplify elsewhere; (f) composition uses leading lines (rails, spokes, corridors) and frames within frames (viewports, hatches) to point at the subject.\n\n### PROGRESSIVE ARC LOGIC:\n1. **SUBSTANTIVE MOVEMENT**: Each panel represents a clear, progressive step in the narrative action or cinematic camera movement.\n2. **CONTINUOUS FLOW**: The subject's trajectory across the grid must be logical and continuous.\n\n### SUBJECT & CONTEXT:\n1. **VISUAL DNA**: Maintain strict character identity.\n2. **CONTEXT PRESERVATION**: Restate era in EVERY frame prompt. No pronouns.\n\nDescriptions of narrative arc frames:\n\nPanel 1: CLOSE-UP. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. Close-up on Ana's face, lips slightly parted in continued amusement, eyes watching Vik off-screen. Red warning lamp reflections visible in her eyes. The coffee beads on Vik's jaw are visible in the shallow depth of field. Deep focus keeps the console geometry readable behind her. Late-1990s hand-drawn cel animation for a jazz-noir space western: confident ink linework with varied line weight, flat cel shading with hard shadow shapes, slightly grainy film texture and gentle halation, muted teal, steel and amber palette cut by red warning light, lived-in battered machinery, cinematic widescreen-style compositions in a vertical frame. Not photoreal, not 3D CGI, not chibi. This grid will consists of scenes from 14 to 14 and is a direct continuation of the previous scenes. Refer to location, lighting, and characters as established in the references. ONE TAKE: the panels are consecutive moments of one continuous camera move; keep the people, costumes, ship, props and light identical across panels, only the camera position and framing change. Generate ONE single frame only, rendered as a standalone vertically-oriented 9:16 cinematic panel. Keep the look of the preceding panels - same faces, costumes, location, visual medium, palette, color grading and rendering quality - but compose a NEW shot: camera setup, character positions, actions and lighting changes exactly as this panel's description states. Never repeat the previous frame's composition.\nReferences:\nInput image 1 to be used as Character Reference - use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes. only.\nInput image 2 to be used as Character Reference - use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes. only.\nInput image 3 to be used as Scene Reference - previous shots from scene 13 to 13 at LOC_1: match characters' faces and costumes, the location and the visual style; do NOT copy its framing or character positions - stage each new panel as its description says only.",
+   "refs": [
+    {
+     "n": 1,
+     "name": "use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes.",
+     "role": "Character Reference - use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes.",
+     "type": "character",
+     "url": "drafts/match-the-spin-v58/assets/5f9034e2-47b8-43f3-9145-952cb912b83e_ref_Ana.png"
+    },
+    {
+     "n": 2,
+     "name": "use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes.",
+     "role": "Character Reference - use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes.",
+     "type": "character",
+     "url": "drafts/match-the-spin-v58/assets/ab442de1-f16a-49ac-9e1b-a8372e83dcf0_ref_Vik.png"
+    },
+    {
+     "n": 3,
+     "name": "previous shots from scene 13 to 13 at LOC_1: match characters' faces and costumes, the location and the visual style; do NOT copy its framing or character positions - stage each new panel as its description says",
+     "role": "Scene Reference - previous shots from scene 13 to 13 at LOC_1: match characters' faces and costumes, the location and the visual style; do NOT copy its framing or character positions - stage each new panel as its description says",
+     "type": "scene",
+     "url": "drafts/match-the-spin-v58/assets/718dd611-7936-4198-ae4a-4042ad915d59_openai_batch.png"
+    }
+   ],
+   "shots": [
+    14,
+    14
+   ]
+  },
+  {
+   "grid": "drafts/match-the-spin-v58/assets/b893e724-d8e5-41bc-ab84-af7d69fbf954_openai_batch.png",
+   "index": 5,
+   "prompt": "Art medium: Late-1990s hand-drawn cel animation for a jazz-noir space western: confident ink linework with varied line weight, flat cel shading with hard shadow shapes, slightly grainy film texture and gentle halation, muted teal, steel and amber palette cut by red warning light, lived-in battered machinery, cinematic widescreen-style compositions in a vertical frame. Not photoreal, not 3D CGI, not chibi. Draw the character in exactly this medium. ### NARRATIVE ARC GENERATION PROTOCOL\nGenerate a grid representing a continuous cinematic sequence that captures a substantive visual arc. The panels must be usable as keyframes for a 1-minute video take.\n\n### SPATIAL & COMPOSITION CONSTRAINTS (CRITICAL):\n1. **SPATIAL ANCHORING & FREE CAMERA**: The panels represent different cinematic camera setups (Wide Establishing Shot, Over-The-Shoulder, Reverse Angle, Close-Up) within highly detailed physical spaces. If multiple panels share the same Location description, you MUST maintain perfect architectural geometry, furniture placement, and lighting continuity for that room across those panels, even as the camera spins 180 degrees or changes angles. Treat the room like a fixed 3D render.\n2. **OBJECT PERMANENCE & PROPS (CRITICAL)**: DO NOT invent large furniture (like tables, desks, or thrones) unless explicitly requested in the prompt. Do not randomly add them mid-scene.\n3. **DEPTH & PERSPECTIVE**: Ensure foreground and background elements align with the location description. Maintain realistic scale. No giant floating heads over tiny backgrounds. \n4. **WARDROBE & POSTURE**: You MUST strictly lock each character's clothing, hairstyle, and physical build across ALL panels. Characters MUST maintain realistic anatomical postures.\n5. **DYNAMIC CROWDS (NO CLONES)**: NEVER use collective nouns like 'group of people' or 'crowd'. Specify the exact number of background extras (e.g., 'three people'), their exact relative positions, diverse facial features, distinct clothing, eye direction, and expressions. DO NOT copy-paste identical clones.\n6. **NO SPLIT SCREENS**: Each panel MUST be a single cinematic frame. ABSOLUTELY NO diagonal split-screens, comic-book dividers, or in-panel collages.\n7. **REFERENCE MULTIPLEXING**: You will receive multiple Character References. You MUST strictly isolate each character's identity to the specific panel they are mentioned in. DO NOT bleed or merge different character faces/clothes together. NEVER create deformed compositions.\n8. **CHARACTER CONTINUITY & NAMING**: Enclose character names in brackets with explicit referential metadata describing their current state (e.g., '[John, sitting on the left side of the room, looking angry]'). If a character reappears in a later panel within the same location, explicitly lock their position (e.g., if seated in panel 1, they must still be seated in panel 3). Characters must not magically disappear when the camera moves between panels.\n9. **OPTICAL CLARITY (CRITICAL)**: Photograph every panel with deep focus, as on a large-format cinema camera stopped down: the background architecture, steps, water, horizon and light sources are crisp and fully resolved, never smeared, melted or mushy. Every face in frame - including small, distant or background figures - has clearly drawn, symmetric eyes, a correct nose and mouth, and correct hands. Low light means dark and grainy, never blurry. Depth of field follows the lens: in wide shots everything is in focus; when the subject is close to the camera, the faces and the subject stay crisp while the distant background softens with gentle lens blur and soft bokeh on lights, giving real depth (softened, never smeared or melted).\n10. **PANEL FORMAT**: The canvas is 9:16. Split it into exactly the requested panels with thin black borders; every panel is itself a vertical 9:16 frame, and nothing crosses a border.\n11. **PHYSICS**: Obey gravity and real cause and effect in every panel. Water, smoke, sparks and light come from a visible source in the frame (water pours from hands or a vessel and falls downward; light comes from the lamp, fire or sky shown); nothing streams in from outside the frame, floats, or glows without a source. Bodies keep real weight, contact and scale; one water depth per person. When a description states its world's physics (e.g. Mars low gravity: a pour falls in a slower, taller, longer arc), draw that physics clearly. Props carry no readable printed words.\n12. **ACTING**: Every face acts the emotion of its moment as the description and dialogue imply: show it in the eyes, brows, mouth, jaw, posture and hands (wide eyes and clenched jaw under strain, a tight controlled smirk, sweat, white knuckles). Calm characters show control under pressure, not a portrait pose. Faces are never the reference sheet's neutral expression or a default half-smile.\n13. **SCALE & DEPTH**: Draw true relative size. A huge structure (a station, a ship, a city) reads huge: only part of it fits the frame, it runs past the edges, and small details (windows, lights, figures) show its scale; never a small toy floating close by. Layer every frame into foreground, middle ground and background. Choose the lens for the space: a wide-angle lens inside rooms and cockpits so they read as real spaces, a long lens outside so distant giants tower and compress.\n14. **BREATHING ROOM**: Frame each panel at the shot size its description asks for and vary the sizes across the grid; wide and establishing frames leave open negative space around the subject. Not every panel is a tight close-up.\n15. **LIGHT & DEPTH CUES (anti-flat)**: Every panel must read as 3D space, not a flat illustration: (a) one motivated key light with a clear direction whose cast shadows fall consistently on faces, bodies and surfaces; (b) rim or bounce light and value contrast separating the subject from the background; (c) a foreground element partly covering the subject, with middle and far layers behind; (d) a deliberate camera height (low, high, top-down) with visible perspective lines and foreshortening; (e) falloff with distance (far things hazier, simpler, lighter or darker); (f) a scale cue and focus falloff behind close subjects.\n16. **COMPOSITION & READABILITY**: (a) value hierarchy: the brightest, highest-contrast spot sits on the subject's face or the key action, and the rest of the frame is quieter; squint at the panel and the eye still lands there first; (b) warm/cool contrast from the light sources themselves (a warm interior against cold space, an amber lamp with cool starlight fill), never a uniform tint; (c) the 180-degree rule: each character keeps their screen side and facing direction across panels and eyelines meet; (d) every pose reads as a clear silhouette, with arms and hands apart from the torso and props, never tangled; (e) detail and the sharpest edges concentrate at the focal point and simplify elsewhere; (f) composition uses leading lines (rails, spokes, corridors) and frames within frames (viewports, hatches) to point at the subject.\n\n### PROGRESSIVE ARC LOGIC:\n1. **SUBSTANTIVE MOVEMENT**: Each panel represents a clear, progressive step in the narrative action or cinematic camera movement.\n2. **CONTINUOUS FLOW**: The subject's trajectory across the grid must be logical and continuous.\n\n### SUBJECT & CONTEXT:\n1. **VISUAL DNA**: Maintain strict character identity.\n2. **CONTEXT PRESERVATION**: Restate era in EVERY frame prompt. No pronouns.\n\nDescriptions of narrative arc frames:\n\nPanel 1: EXTREME WIDE. Same location as the earlier shots, new camera setup. Outside the Marlowe’s viewport, looking back through the glass. The Marlowe and the derelict ring station are locked together, their hulls joined at the docking ring and rotating as one against the star field. Through the cockpit glass, the dim console glow and the two seated silhouettes remain faintly visible. The camera continues its drift outward until the joined ships dominate the frame. Violet-purple star field stretches infinitely. Late-1990s hand-drawn cel animation for a jazz-noir space western: confident ink linework with varied line weight, flat cel shading with hard shadow shapes, slightly grainy film texture and gentle halation, muted teal, steel and amber palette cut by red warning light, lived-in battered machinery, cinematic widescreen-style compositions in a vertical frame. Not photoreal, not 3D CGI, not chibi. This grid will consists of scenes from 15 to 15 and is a direct continuation of the previous scenes. Refer to location, lighting, and characters as established in the references. ONE TAKE: the panels are consecutive moments of one continuous camera move; keep the people, costumes, ship, props and light identical across panels, only the camera position and framing change. Generate ONE single frame only, rendered as a standalone vertically-oriented 9:16 cinematic panel. Keep the look of the preceding panels - same faces, costumes, location, visual medium, palette, color grading and rendering quality - but compose a NEW shot: camera setup, character positions, actions and lighting changes exactly as this panel's description states. Never repeat the previous frame's composition.\nReferences:\nInput image 1 to be used as Character Reference - use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes. only.\nInput image 2 to be used as Character Reference - use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes. only.\nInput image 3 to be used as Scene Reference - previous shots from scene 14 to 14 at LOC_1: match characters' faces and costumes, the location and the visual style; do NOT copy its framing or character positions - stage each new panel as its description says only.",
+   "refs": [
+    {
+     "n": 1,
+     "name": "use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes.",
+     "role": "Character Reference - use the exact face for the character named Ana across the scenes. Apparent age: 35 years old - show that age honestly in skin, hair and eyes.",
+     "type": "character",
+     "url": "drafts/match-the-spin-v58/assets/5f9034e2-47b8-43f3-9145-952cb912b83e_ref_Ana.png"
+    },
+    {
+     "n": 2,
+     "name": "use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes.",
+     "role": "Character Reference - use the exact face for the character named Vik across the scenes. Apparent age: 40 years old - show that age honestly in skin, hair and eyes.",
+     "type": "character",
+     "url": "drafts/match-the-spin-v58/assets/ab442de1-f16a-49ac-9e1b-a8372e83dcf0_ref_Vik.png"
+    },
+    {
+     "n": 3,
+     "name": "previous shots from scene 14 to 14 at LOC_1: match characters' faces and costumes, the location and the visual style; do NOT copy its framing or character positions - stage each new panel as its description says",
+     "role": "Scene Reference - previous shots from scene 14 to 14 at LOC_1: match characters' faces and costumes, the location and the visual style; do NOT copy its framing or character positions - stage each new panel as its description says",
+     "type": "scene",
+     "url": "drafts/match-the-spin-v58/assets/4b577f1a-7b4e-43e9-95d3-b7f687c6d9e6_openai_batch.png"
+    }
+   ],
+   "shots": [
+    15,
+    15
+   ]
+  }
+ ],
+ "idea_id": "72deea29-0d82-4e87-a653-2f373e7ca156",
+ "runtime_s": 50.0,
+ "shots": [
+  {
+   "audio_type": "dialogue",
+   "continues_dialogue": false,
+   "duration": 3.5,
+   "grid_index": 0,
+   "image": "drafts/match-the-spin-v58/assets/55fa32d2-c3bf-4120-a41c-b5b3b341c11e_crop_0.png",
+   "location": "LOC_1",
+   "motion": "ANA's eyes move subtly to track the tumbling ring station reflection within her pupils. The camera is locked; her head remains perfectly still. Only her eyes shift to follow the motion of the station., dialogue: It's spinning at sixty-eight RPM.",
+   "n": 1,
+   "panel_prompt": "EXTREME CLOSE-UP. Exactly 1 person in frame: Ana; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Establishing Location: Cockpit of the freighter Marlowe, a battered interstellar vessel. The interior is cramped and dim, dominated by dark metal panels and a cluttered console. A wide curved viewport takes up the rear section. Lighting is practical and gritty, with cool blue exterior light leaking in and red warning lamps providing harsh internal glows. The space feels lived-in and functional, with worn switches and instruments. [ANA] (filling the vertical frame, cropped from just above the hairline to just below the shoulders) eyes wide and alert, reflecting the derelict ring station tumbling in her pupils. Cool blue exterior light from frame right; dim red warning lamps pulse from behind her. The background is the dark, crowded cockpit interior, rendered in flat cel shading with hard shadow shapes. Generous negative space above her head.",
+   "shot_type": "EXTREME CLOSE-UP",
+   "speaker": "ANA",
+   "text": "It's spinning at sixty-eight RPM.",
+   "transition": "SMASH CUT",
+   "video": {
+    "aspect_ratio": "9:16",
+    "clip": null,
+    "duration_s": 4,
+    "end_frame": null,
+    "frame_note": "single start frame",
+    "generate_audio": false,
+    "model": "seedance",
+    "prompt": "Camera: on a tripod at eye level, a barely perceptible push-in of about 2% over the whole clip at constant speed; no pan, no tilt, no zoom, no shake. ANA's eyes move subtly to track the tumbling ring station reflection within her pupils. Only her eyes shift to follow the motion of the station. Everyone in frame breathes naturally and blinks once or twice; no other body movement beyond the described action. Ana (filling the vertical frame, cropped from just above the hairline to just below the shoulders) is talking for the whole clip: lips and jaw move continuously as in natural speech and the face stays visible; everyone else keeps their mouth closed. Keep the framing, faces, costumes and setting exactly as in the image; no new people, no on-screen text.",
+    "resolution": "480p",
+    "start_frame": "drafts/match-the-spin-v58/assets/55fa32d2-c3bf-4120-a41c-b5b3b341c11e_crop_0.png"
+   }
+  },
+  {
+   "audio_type": "silence",
+   "continues_dialogue": false,
+   "duration": 2.95,
+   "grid_index": 0,
+   "image": "drafts/match-the-spin-v58/assets/55fa32d2-c3bf-4120-a41c-b5b3b341c11e_crop_1.png",
+   "location": "LOC_1",
+   "motion": "The camera executes a gentle, steady dolly sideways over ANA's shoulder. ANA's head and shoulder remain dark at frame left. The ring station continues its end-over-end rotation in the background. All geometry stays static; only the camera perspective shifts.",
+   "n": 2,
+   "panel_prompt": "OVER-THE-SHOULDER. Exactly 1 person in frame: Ana; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [ANA] remains in frame at frame left, her dark silhouette against the viewport. Beyond the scratched glass, the ring station cartwheels past, its broken sections rotating end over end. The camera drifts sideways over her shoulder in a smooth, weightless arc. Low warm instrument light glows below; cool blue space light comes from the viewport. The background is composed in flat cel shading.",
+   "shot_type": "OVER-THE-SHOULDER",
+   "speaker": null,
+   "text": "[ANA] remains in frame at frame left, her dark silhouette against the viewport. Beyond the scratched glass, the ring station cartwheels past, its broken sections rotating end over end. The camera drifts sideways over her shoulder in a smooth, weightless arc. Low warm instrument light glows below; cool blue space light comes from the viewport. The background is composed in flat cel shading.",
+   "transition": "CONTINUOUS",
+   "video": {
+    "aspect_ratio": "9:16",
+    "clip": null,
+    "duration_s": 4,
+    "end_frame": "drafts/match-the-spin-v58/assets/55fa32d2-c3bf-4120-a41c-b5b3b341c11e_crop_1.png",
+    "frame_note": "continuous take from shot 1: starts on shot 1 (the pipeline prefers the last frame of that shot's clip when it exists) and ends on this shot",
+    "generate_audio": false,
+    "model": "seedance",
+    "prompt": "Camera: a slow, steady dolly push-in of about 10% over the whole clip at constant speed, straight toward the far subject; no pan, no tilt, no zoom, no shake. ANA's head and shoulder remain dark at frame left. The ring station continues its end-over-end rotation in the background. Everyone in frame breathes naturally and blinks once or twice; no other body movement beyond the described action. Mouths stay closed. Keep the framing, faces, costumes and setting exactly as in the image; no new people, no on-screen text.",
+    "resolution": "480p",
+    "start_frame": "drafts/match-the-spin-v58/assets/55fa32d2-c3bf-4120-a41c-b5b3b341c11e_crop_0.png"
+   }
+  },
+  {
+   "audio_type": "dialogue",
+   "continues_dialogue": false,
+   "duration": 3.166666666666667,
+   "grid_index": 0,
+   "image": "drafts/match-the-spin-v58/assets/55fa32d2-c3bf-4120-a41c-b5b3b341c11e_crop_2.png",
+   "location": "LOC_1",
+   "motion": "[VIK] remains motionless in the seat. The camera pushes forward and down past his hand on the throttle. No other characters move. The console lamps continue their blinking pattern., dialogue: Then we spin at sixty-eight.",
+   "n": 3,
+   "panel_prompt": "CLOSE-UP. Exactly 1 person in frame: Vik; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [VIK] (slouched in the pilot seat, lanky frame relaxed) face calm and deadpan, eyes fixed forward beneath a faint reflection of the tumbling station. The cluttered console surrounds him, warning lamps blinking red. He does not look at Ana. The background is the dim cockpit interior.",
+   "shot_type": "CLOSE-UP",
+   "speaker": "VIK",
+   "text": "Then we spin at sixty-eight.",
+   "transition": "CONTINUOUS",
+   "video": {
+    "aspect_ratio": "9:16",
+    "clip": null,
+    "duration_s": 4,
+    "end_frame": "drafts/match-the-spin-v58/assets/55fa32d2-c3bf-4120-a41c-b5b3b341c11e_crop_2.png",
+    "frame_note": "continuous take from shot 2: starts on shot 2 (the pipeline prefers the last frame of that shot's clip when it exists) and ends on this shot",
+    "generate_audio": false,
+    "model": "seedance",
+    "prompt": "Camera: on a tripod at eye level, a barely perceptible push-in of about 2% over the whole clip at constant speed; no pan, no tilt, no zoom, no shake. [VIK] remains motionless in the seat. No other characters move. The console lamps continue their blinking pattern. Everyone in frame breathes naturally and blinks once or twice; no other body movement beyond the described action. Vik (slouched in the pilot seat, lanky frame relaxed) is talking for the whole clip: lips and jaw move continuously as in natural speech and the face stays visible; everyone else keeps their mouth closed. Keep the framing, faces, costumes and setting exactly as in the image; no new people, no on-screen text.",
+    "resolution": "480p",
+    "start_frame": "drafts/match-the-spin-v58/assets/55fa32d2-c3bf-4120-a41c-b5b3b341c11e_crop_1.png"
+   }
+  },
+  {
+   "audio_type": "dialogue",
+   "continues_dialogue": false,
+   "duration": 3.166666666666667,
+   "grid_index": 0,
+   "image": "drafts/match-the-spin-v58/assets/55fa32d2-c3bf-4120-a41c-b5b3b341c11e_crop_3.png",
+   "location": "LOC_1",
+   "motion": "ANA's fingers press among the worn switches. The coffee sphere drifts slowly behind her. The camera rises above the seats toward the cockpit ceiling. [VIK] remains seated beyond her, absolutely still., dialogue: The manual says that's impossible.",
+   "n": 4,
+   "panel_prompt": "CLOSE-UP. Exactly 1 person in frame: Ana; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [ANA] (visible partly above her arm, tense, tightened lips, alert eyes) fingers press among worn switches. Red warning lights strobe across her knuckles. The floating coffee sphere drifts behind her. Blue exterior light holds at frame right. The console glows warm below.",
+   "shot_type": "CLOSE-UP",
+   "speaker": "ANA",
+   "text": "The manual says that's impossible.",
+   "transition": "CONTINUOUS",
+   "video": {
+    "aspect_ratio": "9:16",
+    "clip": null,
+    "duration_s": 4,
+    "end_frame": "drafts/match-the-spin-v58/assets/55fa32d2-c3bf-4120-a41c-b5b3b341c11e_crop_3.png",
+    "frame_note": "continuous take from shot 3: starts on shot 3 (the pipeline prefers the last frame of that shot's clip when it exists) and ends on this shot",
+    "generate_audio": false,
+    "model": "seedance",
+    "prompt": "Camera: on a tripod at eye level, a barely perceptible push-in of about 2% over the whole clip at constant speed; no pan, no tilt, no zoom, no shake. ANA's fingers press among the worn switches. The coffee sphere drifts slowly behind her. [VIK] remains seated beyond her, absolutely still. Everyone in frame breathes naturally and blinks once or twice; no other body movement beyond the described action. Ana (visible partly above her arm, tense, tightened lips, alert eyes) is talking for the whole clip: lips and jaw move continuously as in natural speech and the face stays visible; everyone else keeps their mouth closed. Keep the framing, faces, costumes and setting exactly as in the image; no new people, no on-screen text.",
+    "resolution": "480p",
+    "start_frame": "drafts/match-the-spin-v58/assets/55fa32d2-c3bf-4120-a41c-b5b3b341c11e_crop_2.png"
+   }
+  },
+  {
+   "audio_type": "dialogue",
+   "continues_dialogue": false,
+   "duration": 3.8333333333333335,
+   "grid_index": 1,
+   "image": "drafts/match-the-spin-v58/assets/0406aacc-3bc2-4422-a64e-5cd4c01750d9_crop_0.png",
+   "location": "LOC_1",
+   "motion": "The camera whips right across the cockpit to VIK. VIK remains slouched. ANA turns toward him. The stars stretch into arcs outside the viewport. All motion is driven by the camera movement and the rolling ship., dialogue: The manual's never been late on rent.",
+   "n": 5,
+   "panel_prompt": "WIDE. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. The entire cockpit comes into view: two battered seats, the wide curved viewport, the cluttered console, and red warning lights strobing around both occupants. VIK remains slouched with one hand on the stick. ANA turns from the side console toward him, one hand poised above its switches. Outside, the stars begin to stretch into short arcs as the Marlowe rolls. The whole scene is composed in cinematic widescreen-style within the vertical frame.",
+   "shot_type": "WIDE",
+   "speaker": "VIK",
+   "text": "The manual's never been late on rent.",
+   "transition": "CONTINUOUS",
+   "video": {
+    "aspect_ratio": "9:16",
+    "clip": null,
+    "duration_s": 4,
+    "end_frame": "drafts/match-the-spin-v58/assets/0406aacc-3bc2-4422-a64e-5cd4c01750d9_crop_0.png",
+    "frame_note": "continuous take from shot 4: starts on shot 4 (the pipeline prefers the last frame of that shot's clip when it exists) and ends on this shot",
+    "generate_audio": false,
+    "model": "seedance",
+    "prompt": "Camera: on a tripod, an extremely slow push-in of about 5% over the whole clip at constant speed; no pan, no tilt, no zoom, no shake. VIK remains slouched. ANA turns toward him. The stars stretch into arcs outside the viewport. Everyone in frame breathes naturally and blinks once or twice; no other body movement beyond the described action. Vik is talking for the whole clip: lips and jaw move continuously as in natural speech and the face stays visible; everyone else keeps their mouth closed. Keep the framing, faces, costumes and setting exactly as in the image; no new people, no on-screen text.",
+    "resolution": "480p",
+    "start_frame": "drafts/match-the-spin-v58/assets/55fa32d2-c3bf-4120-a41c-b5b3b341c11e_crop_3.png"
+   }
+  },
+  {
+   "audio_type": "dialogue",
+   "continues_dialogue": false,
+   "duration": 3.5,
+   "grid_index": 1,
+   "image": "drafts/match-the-spin-v58/assets/0406aacc-3bc2-4422-a64e-5cd4c01750d9_crop_1.png",
+   "location": "LOC_1",
+   "motion": "The floating coffee cup turns slowly. Dark coffee escapes the rim, gathering into a wobbling sphere. [ANA]'s eyes track the motion. [VIK] remains absolutely still in the seat. The camera tracks toward ANA's hand at the side panel., dialogue: If this fails, we die broke.",
+   "n": 6,
+   "panel_prompt": "CLOSE-UP. Exactly 1 person in frame: Ana; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [ANA] (wary, level stare) watches from the background. The cup turns slowly in midair. Its dark coffee escapes the rim and gathers into a wobbling translucent sphere beside it. Blue exterior light holds at frame right, and the console glows warm below. VIK remains seated beyond her.",
+   "shot_type": "CLOSE-UP",
+   "speaker": "ANA",
+   "text": "If this fails, we die broke.",
+   "transition": "CONTINUOUS",
+   "video": {
+    "aspect_ratio": "9:16",
+    "clip": null,
+    "duration_s": 4,
+    "end_frame": "drafts/match-the-spin-v58/assets/0406aacc-3bc2-4422-a64e-5cd4c01750d9_crop_1.png",
+    "frame_note": "continuous take from shot 5: starts on shot 5 (the pipeline prefers the last frame of that shot's clip when it exists) and ends on this shot",
+    "generate_audio": false,
+    "model": "seedance",
+    "prompt": "Camera: on a tripod at eye level, a barely perceptible push-in of about 2% over the whole clip at constant speed; no pan, no tilt, no zoom, no shake. The floating coffee cup turns slowly. Dark coffee escapes the rim, gathering into a wobbling sphere. [ANA]'s eyes track the motion. [VIK] remains absolutely still in the seat. Everyone in frame breathes naturally and blinks once or twice; no other body movement beyond the described action. Ana (wary, level stare) is talking for the whole clip: lips and jaw move continuously as in natural speech and the face stays visible; everyone else keeps their mouth closed. Keep the framing, faces, costumes and setting exactly as in the image; no new people, no on-screen text.",
+    "resolution": "480p",
+    "start_frame": "drafts/match-the-spin-v58/assets/0406aacc-3bc2-4422-a64e-5cd4c01750d9_crop_0.png"
+   }
+  },
+  {
+   "audio_type": "dialogue",
+   "continues_dialogue": false,
+   "duration": 3.0,
+   "grid_index": 1,
+   "image": "drafts/match-the-spin-v58/assets/0406aacc-3bc2-4422-a64e-5cd4c01750d9_crop_2.png",
+   "location": "LOC_1",
+   "motion": "[VIK] remains motionless. ANA's hand presses the switches. The coffee sphere ripples gently behind her. The camera pulls back and arcs around to the viewport., dialogue: Broke I'm used to.",
+   "n": 7,
+   "panel_prompt": "CLOSE-UP. Exactly 1 person in frame: Vik; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [VIK] (calm, deadpan) seated beyond ANA. Her fingers press among worn switches. Red warning lights strobe across her knuckles. Her face is partly visible above her arm, composed but tense, with tightened lips and alert eyes. The floating coffee sphere drifts behind her, its surface rippling.",
+   "shot_type": "CLOSE-UP",
+   "speaker": "VIK",
+   "text": "Broke I'm used to.",
+   "transition": "CONTINUOUS",
+   "video": {
+    "aspect_ratio": "9:16",
+    "clip": null,
+    "duration_s": 4,
+    "end_frame": "drafts/match-the-spin-v58/assets/0406aacc-3bc2-4422-a64e-5cd4c01750d9_crop_2.png",
+    "frame_note": "continuous take from shot 6: starts on shot 6 (the pipeline prefers the last frame of that shot's clip when it exists) and ends on this shot",
+    "generate_audio": false,
+    "model": "seedance",
+    "prompt": "Camera: on a tripod at eye level, a barely perceptible push-in of about 2% over the whole clip at constant speed; no pan, no tilt, no zoom, no shake. [VIK] remains motionless. ANA's hand presses the switches. The coffee sphere ripples gently behind her. Everyone in frame breathes naturally and blinks once or twice; no other body movement beyond the described action. Vik (calm, deadpan) is talking for the whole clip: lips and jaw move continuously as in natural speech and the face stays visible; everyone else keeps their mouth closed. Keep the framing, faces, costumes and setting exactly as in the image; no new people, no on-screen text.",
+    "resolution": "480p",
+    "start_frame": "drafts/match-the-spin-v58/assets/0406aacc-3bc2-4422-a64e-5cd4c01750d9_crop_1.png"
+   }
+  },
+  {
+   "audio_type": "silence",
+   "continues_dialogue": false,
+   "duration": 4.42,
+   "grid_index": 1,
+   "image": "drafts/match-the-spin-v58/assets/0406aacc-3bc2-4422-a64e-5cd4c01750d9_crop_3.png",
+   "location": "LOC_1",
+   "motion": "The camera descends and orbits the floating coffee cup. The cup continues its slow rotation. All background geometry remains static. The camera moves in a smooth, gentle arc around the central prop.",
+   "n": 8,
+   "panel_prompt": "OVER-THE-SHOULDER. Exactly 2 people in frame: Ana, Vik; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [ANA] and [VIK] in the wide cockpit view. The camera orbits a coffee cup floating near the console. The cup turns slowly. Blue exterior light and warm console glow. The stars stretch into arcs outside. The scene resolves in flat cel shading with hard shadow shapes.",
+   "shot_type": "OVER-THE-SHOULDER",
+   "speaker": null,
+   "text": "[ANA] and [VIK] in the wide cockpit view. The camera orbits a coffee cup floating near the console. The cup turns slowly. Blue exterior light and warm console glow. The stars stretch into arcs outside. The scene resolves in flat cel shading with hard shadow shapes.",
+   "transition": "CONTINUOUS",
+   "video": {
+    "aspect_ratio": "9:16",
+    "clip": null,
+    "duration_s": 4,
+    "end_frame": "drafts/match-the-spin-v58/assets/0406aacc-3bc2-4422-a64e-5cd4c01750d9_crop_3.png",
+    "frame_note": "continuous take from shot 7: starts on shot 7 (the pipeline prefers the last frame of that shot's clip when it exists) and ends on this shot",
+    "generate_audio": false,
+    "model": "seedance",
+    "prompt": "Camera: a slow, steady dolly push-in of about 10% over the whole clip at constant speed, straight toward the far subject; no pan, no tilt, no zoom, no shake. The cup continues its slow rotation. All background geometry remains static. Everyone in frame breathes naturally and blinks once or twice; no other body movement beyond the described action. Mouths stay closed. Keep the framing, faces, costumes and setting exactly as in the image; no new people, no on-screen text.",
+    "resolution": "480p",
+    "start_frame": "drafts/match-the-spin-v58/assets/0406aacc-3bc2-4422-a64e-5cd4c01750d9_crop_2.png"
+   }
+  },
+  {
+   "audio_type": "silence",
+   "continues_dialogue": false,
+   "duration": 5.16,
+   "grid_index": 2,
+   "image": "drafts/match-the-spin-v58/assets/22a5f6cc-fda7-4d1e-a031-3bfc6bc74d3f_crop_0.png",
+   "location": "LOC_1",
+   "motion": "The camera executes a slow, gentle orbit around the floating coffee cup near the console. The coffee cup rotates on its axis. Blue exterior light leaks through the rear viewport, casting cool tones, while red warning lamps provide internal glows. The star field outside rotates in perfect circular arcs. The two characters remain still in their seats. All geometry and machinery remain static and locked in place.",
+   "n": 9,
+   "panel_prompt": "EXTREME WIDE. Exactly 2 people in frame: Ana, Vik; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [Ana] (screen right, seated at console, gripping armrest, expression alert) and [Vik] (screen left, leaning back, relaxed) in the wide cockpit view. The derelict ring station hangs suddenly still beyond the curved viewport, its broken structure upright and readable. Outside, the stars wheel in complete circles around it. The cockpit warning lamps pulse red. The camera orbits a coffee cup floating near the console. The cup turns slowly. Blue exterior light and warm console glow. The stars stretch into arcs outside. The scene resolves in flat cel shading with hard shadow shapes. Generous headroom above heads. Deep focus keeps station and background sharp.",
+   "shot_type": "EXTREME WIDE",
+   "speaker": null,
+   "text": "[Ana] (screen right, seated at console, gripping armrest, expression alert) and [Vik] (screen left, leaning back, relaxed) in the wide cockpit view. The derelict ring station hangs suddenly still beyond the curved viewport, its broken structure upright and readable. Outside, the stars wheel in complete circles around it. The cockpit warning lamps pulse red. The camera orbits a coffee cup floating near the console. The cup turns slowly. Blue exterior light and warm console glow. The stars stretch into arcs outside. The scene resolves in flat cel shading with hard shadow shapes. Generous headroom above heads. Deep focus keeps station and background sharp.",
+   "transition": "CONTINUOUS",
+   "video": {
+    "aspect_ratio": "9:16",
+    "clip": null,
+    "duration_s": 5,
+    "end_frame": "drafts/match-the-spin-v58/assets/22a5f6cc-fda7-4d1e-a031-3bfc6bc74d3f_crop_0.png",
+    "frame_note": "continuous take from shot 8: starts on shot 8 (the pipeline prefers the last frame of that shot's clip when it exists) and ends on this shot",
+    "generate_audio": false,
+    "model": "seedance",
+    "prompt": "Camera: on a tripod, an extremely slow push-in of about 5% over the whole clip at constant speed; no pan, no tilt, no zoom, no shake. The coffee cup rotates on its axis. Blue exterior light leaks through the rear viewport, casting cool tones, while red warning lamps provide internal glows. The star field outside rotates in perfect circular arcs. The two characters remain still in their seats. All geometry and machinery remain static and locked in place. Everyone in frame breathes naturally and blinks once or twice; no other body movement beyond the described action. Mouths stay closed. Keep the framing, faces, costumes and setting exactly as in the image; no new people, no on-screen text.",
+    "resolution": "480p",
+    "start_frame": "drafts/match-the-spin-v58/assets/0406aacc-3bc2-4422-a64e-5cd4c01750d9_crop_3.png"
+   }
+  },
+  {
+   "audio_type": "silence",
+   "continues_dialogue": false,
+   "duration": 3.69,
+   "grid_index": 2,
+   "image": "drafts/match-the-spin-v58/assets/22a5f6cc-fda7-4d1e-a031-3bfc6bc74d3f_crop_1.png",
+   "location": "LOC_1",
+   "motion": "The camera executes a smooth, continuous dolly push forward toward the viewport. The docking ring image grows in size, its corroded metal rim sliding across the glass. Blue light intensity increases on the cockpit curves. The red console reflections stay constant. The star field background remains static. The coffee cup and characters are not visible in this frame.",
+   "n": 10,
+   "panel_prompt": "EXTREME CLOSE-UP. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. The station’s docking ring swells from a distant shape to fill nearly the entire window. Its corroded metal rim slides slowly across the glass as the two vessels draw together. Blue exterior light sharpens along the cockpit’s curves; the console’s red reflections remain steady below. The viewport fills with the ring's metal structure. No characters in foreground.",
+   "shot_type": "EXTREME CLOSE-UP",
+   "speaker": null,
+   "text": "The station’s docking ring swells from a distant shape to fill nearly the entire window. Its corroded metal rim slides slowly across the glass as the two vessels draw together. Blue exterior light sharpens along the cockpit’s curves; the console’s red reflections remain steady below. The viewport fills with the ring's metal structure. No characters in foreground.",
+   "transition": "CONTINUOUS",
+   "video": {
+    "aspect_ratio": "9:16",
+    "clip": null,
+    "duration_s": 4,
+    "end_frame": "drafts/match-the-spin-v58/assets/22a5f6cc-fda7-4d1e-a031-3bfc6bc74d3f_crop_1.png",
+    "frame_note": "continuous take from shot 9: starts on shot 9 (the pipeline prefers the last frame of that shot's clip when it exists) and ends on this shot",
+    "generate_audio": false,
+    "model": "seedance",
+    "prompt": "Camera: on a tripod at eye level, a barely perceptible push-in of about 2% over the whole clip at constant speed; no pan, no tilt, no zoom, no shake. The docking ring image grows in size, its corroded metal rim sliding across the glass. Blue light intensity increases on the cockpit curves. The red console reflections stay constant. The star field background remains static. The coffee cup and characters are not visible in this frame. Everyone in frame breathes naturally and blinks once or twice; no other body movement beyond the described action. Mouths stay closed. Keep the framing, faces, costumes and setting exactly as in the image; no new people, no on-screen text.",
+    "resolution": "480p",
+    "start_frame": "drafts/match-the-spin-v58/assets/22a5f6cc-fda7-4d1e-a031-3bfc6bc74d3f_crop_0.png"
+   }
+  },
+  {
+   "audio_type": "silence",
+   "continues_dialogue": false,
+   "duration": 2.95,
+   "grid_index": 2,
+   "image": "drafts/match-the-spin-v58/assets/22a5f6cc-fda7-4d1e-a031-3bfc6bc74d3f_crop_2.png",
+   "location": "LOC_1",
+   "motion": "The camera rises from beneath the console on a gentle dolly trajectory. Three clamp indicator lights transition from off to green sequentially. A loose cable beneath the console sways gently with the movement. Red warning reflections remain fixed on the panel geometry. The console surface and metal panels remain static.",
+   "n": 11,
+   "panel_prompt": "MEDIUM SHOT. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. Three clamp indicators sit in a recessed row beneath the console. The first turns green; the second follows; then the third. Red warning reflections remain around the panel, but the three green lamps stand clean and fixed. A loose cable sways gently beneath the console. The camera is positioned beneath the console looking up.",
+   "shot_type": "MEDIUM SHOT",
+   "speaker": null,
+   "text": "Three clamp indicators sit in a recessed row beneath the console. The first turns green; the second follows; then the third. Red warning reflections remain around the panel, but the three green lamps stand clean and fixed. A loose cable sways gently beneath the console. The camera is positioned beneath the console looking up.",
+   "transition": "CONTINUOUS",
+   "video": {
+    "aspect_ratio": "9:16",
+    "clip": null,
+    "duration_s": 4,
+    "end_frame": "drafts/match-the-spin-v58/assets/22a5f6cc-fda7-4d1e-a031-3bfc6bc74d3f_crop_2.png",
+    "frame_note": "continuous take from shot 10: starts on shot 10 (the pipeline prefers the last frame of that shot's clip when it exists) and ends on this shot",
+    "generate_audio": false,
+    "model": "seedance",
+    "prompt": "Camera: a slow, steady dolly push-in of about 10% over the whole clip at constant speed, straight toward the subject; no pan, no tilt, no zoom, no shake. A loose cable beneath the console sways gently with the movement. Red warning reflections remain fixed on the panel geometry. The console surface and metal panels remain static. Everyone in frame breathes naturally and blinks once or twice; no other body movement beyond the described action. Mouths stay closed. Keep the framing, faces, costumes and setting exactly as in the image; no new people, no on-screen text.",
+    "resolution": "480p",
+    "start_frame": "drafts/match-the-spin-v58/assets/22a5f6cc-fda7-4d1e-a031-3bfc6bc74d3f_crop_1.png"
+   }
+  },
+  {
+   "audio_type": "dialogue",
+   "continues_dialogue": false,
+   "duration": 2.5,
+   "grid_index": 2,
+   "image": "drafts/match-the-spin-v58/assets/22a5f6cc-fda7-4d1e-a031-3bfc6bc74d3f_crop_3.png",
+   "location": "LOC_1",
+   "motion": "The camera remains locked in a medium two-shot framing. The floating coffee sphere moves from the console toward Vik. It makes contact with his cheek and splashes, beads scattering outward. Vik's head turns slightly toward Ana. Ana's expression flickers with restrained amusement - lips part slightly but no other movement. The coffee beads float briefly in the air before settling. Console geometry and viewport remain completely static in the background., dialogue: ...Show-off.",
+   "n": 12,
+   "panel_prompt": "TWO-SHOT. Exactly 2 people in frame: Vik, Ana; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [Vik] (screen left, chest-up frame, coffee beads on jaw and collar, eyes shifting toward Ana, smallest crease at mouth corner) and [Ana] (screen right, chest-up frame, lips slightly parted in restrained amusement, not moving). Both framed against the curved viewport. The floating coffee sphere reaches Vik and splashes onto his cheek, scattering beads across his jaw and collar. Deep focus: viewport and console remain readable behind them. Generous headroom above both subjects.",
+   "shot_type": "TWO-SHOT",
+   "speaker": "ANA",
+   "text": "...Show-off.",
+   "transition": "CONTINUOUS",
+   "video": {
+    "aspect_ratio": "9:16",
+    "clip": null,
+    "duration_s": 4,
+    "end_frame": "drafts/match-the-spin-v58/assets/22a5f6cc-fda7-4d1e-a031-3bfc6bc74d3f_crop_3.png",
+    "frame_note": "continuous take from shot 11: starts on shot 11 (the pipeline prefers the last frame of that shot's clip when it exists) and ends on this shot",
+    "generate_audio": false,
+    "model": "seedance",
+    "prompt": "Camera: a slow, steady dolly push-in of about 10% over the whole clip at constant speed, centred between the two subjects; no pan, no tilt, no zoom, no shake. The floating coffee sphere moves from the console toward Vik. It makes contact with his cheek and splashes, beads scattering outward. Vik's head turns slightly toward Ana. The coffee beads float briefly in the air before settling. Console geometry and viewport remain completely static in the background. Everything moves at full natural real-time speed: the liquid pours in a continuous, unbroken stream with real weight and splashes where it lands; this motion runs continuously for the whole clip. Everyone in frame breathes naturally and blinks once or twice; no other body movement beyond the described action. Ana (screen right, chest-up frame, lips slightly parted in restrained amusement, not moving) is talking for the whole clip: lips and jaw move continuously as in natural speech and the face stays visible; everyone else keeps their mouth closed. Keep the framing, faces, costumes and setting exactly as in the image; no new people, no on-screen text.",
+    "resolution": "480p",
+    "start_frame": "drafts/match-the-spin-v58/assets/22a5f6cc-fda7-4d1e-a031-3bfc6bc74d3f_crop_2.png"
+   }
+  },
+  {
+   "audio_type": "silence",
+   "continues_dialogue": false,
+   "duration": 2.95,
+   "grid_index": 3,
+   "image": "drafts/match-the-spin-v58/assets/718dd611-7936-4198-ae4a-4042ad915d59_openai_batch.png",
+   "location": "LOC_1",
+   "motion": "The camera closes in for an extreme close-up on Vik's face. He wipes the coffee from his cheek with the back of his hand. His eyes remain fixed on Ana's position off-screen. The smallest dry grin forms at the corner of his mouth. His hand moves from his cheek to grip the console edge. Red warning lamp reflections remain static in the background. No other movement in the frame.",
+   "n": 13,
+   "panel_prompt": "CLOSE-UP. Exactly 1 person in frame: Vik; no other people anywhere in the frame. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. [Vik] (extreme close-up, face crop from just above hairline to just below shoulders, gripping the console edge, dry grin settling at corner of mouth, eyes locked on Ana). No Ana in frame. The red warning lamps cast harsh shadows across his cheek. Deep focus maintains the blurred viewport background behind the extreme crop.",
+   "shot_type": "CLOSE-UP",
+   "speaker": null,
+   "text": "[Vik] (extreme close-up, face crop from just above hairline to just below shoulders, gripping the console edge, dry grin settling at corner of mouth, eyes locked on Ana). No Ana in frame. The red warning lamps cast harsh shadows across his cheek. Deep focus maintains the blurred viewport background behind the extreme crop.",
+   "transition": "CONTINUOUS",
+   "video": {
+    "aspect_ratio": "9:16",
+    "clip": null,
+    "duration_s": 4,
+    "end_frame": "drafts/match-the-spin-v58/assets/718dd611-7936-4198-ae4a-4042ad915d59_openai_batch.png",
+    "frame_note": "continuous take from shot 12: starts on shot 12 (the pipeline prefers the last frame of that shot's clip when it exists) and ends on this shot",
+    "generate_audio": false,
+    "model": "seedance",
+    "prompt": "Camera: on a tripod at eye level, a barely perceptible push-in of about 2% over the whole clip at constant speed; no pan, no tilt, no zoom, no shake. He wipes the coffee from his cheek with the back of his hand. His eyes remain fixed on Ana's position off-screen. The smallest dry grin forms at the corner of his mouth. His hand moves from his cheek to grip the console edge. Red warning lamp reflections remain static in the background. Everyone in frame breathes naturally and blinks once or twice; no other body movement beyond the described action. Mouths stay closed. Keep the framing, faces, costumes and setting exactly as in the image; no new people, no on-screen text.",
+    "resolution": "480p",
+    "start_frame": "drafts/match-the-spin-v58/assets/22a5f6cc-fda7-4d1e-a031-3bfc6bc74d3f_crop_3.png"
+   }
+  },
+  {
+   "audio_type": "silence",
+   "continues_dialogue": false,
+   "duration": 2.21,
+   "grid_index": 4,
+   "image": "drafts/match-the-spin-v58/assets/4b577f1a-7b4e-43e9-95d3-b7f687c6d9e6_openai_batch.png",
+   "location": "LOC_1",
+   "motion": "The camera stays fixed on Ana's face in close-up. Her lips remain slightly parted from the previous line. Her eyes track Vik's movement off-screen. The coffee beads on his jaw settle into position. No facial movement beyond the parted lips. Console geometry remains static in the deep focus background.",
+   "n": 14,
+   "panel_prompt": "CLOSE-UP. Same location as the earlier shots, new camera setup. Place: Cockpit of the freighter Marlowe, a battered interstellar vessel. Close-up on Ana's face, lips slightly parted in continued amusement, eyes watching Vik off-screen. Red warning lamp reflections visible in her eyes. The coffee beads on Vik's jaw are visible in the shallow depth of field. Deep focus keeps the console geometry readable behind her.",
+   "shot_type": "CLOSE-UP",
+   "speaker": null,
+   "text": "Close-up on Ana's face, lips slightly parted in continued amusement, eyes watching Vik off-screen. Red warning lamp reflections visible in her eyes. The coffee beads on Vik's jaw are visible in the shallow depth of field. Deep focus keeps the console geometry readable behind her.",
+   "transition": "CONTINUOUS",
+   "video": {
+    "aspect_ratio": "9:16",
+    "clip": null,
+    "duration_s": 4,
+    "end_frame": "drafts/match-the-spin-v58/assets/4b577f1a-7b4e-43e9-95d3-b7f687c6d9e6_openai_batch.png",
+    "frame_note": "continuous take from shot 13: starts on shot 13 (the pipeline prefers the last frame of that shot's clip when it exists) and ends on this shot",
+    "generate_audio": false,
+    "model": "seedance",
+    "prompt": "Camera: on a tripod at eye level, a barely perceptible push-in of about 2% over the whole clip at constant speed; no pan, no tilt, no zoom, no shake. Her lips remain slightly parted from the previous line. Her eyes track Vik's movement off-screen. The coffee beads on his jaw settle into position. No facial movement beyond the parted lips. Everyone in frame breathes naturally and blinks once or twice; no other body movement beyond the described action. Mouths stay closed. Keep the framing, faces, costumes and setting exactly as in the image; no new people, no on-screen text.",
+    "resolution": "480p",
+    "start_frame": "drafts/match-the-spin-v58/assets/718dd611-7936-4198-ae4a-4042ad915d59_openai_batch.png"
+   }
+  },
+  {
+   "audio_type": "dialogue",
+   "continues_dialogue": false,
+   "duration": 3.0,
+   "grid_index": 5,
+   "image": "drafts/match-the-spin-v58/assets/b893e724-d8e5-41bc-ab84-af7d69fbf954_openai_batch.png",
+   "location": "LOC_1",
+   "motion": "The camera executes a slow, steady dolly-out move moving away from the cockpit viewport. The joined ships of the Marlowe and derelict ring station recede into the distance. The star field stretches into infinite violet-purple arcs. Through the viewport glass, the dim console glow fades. The two seated silhouettes become smaller and smaller against the vast frame. The docking ring where the ships are joined remains the focal point of the shrinking composition. No new geometry appears; all existing elements recede smoothly., dialogue: Somebody has to be.",
+   "n": 15,
+   "panel_prompt": "EXTREME WIDE. Same location as the earlier shots, new camera setup. Outside the Marlowe’s viewport, looking back through the glass. The Marlowe and the derelict ring station are locked together, their hulls joined at the docking ring and rotating as one against the star field. Through the cockpit glass, the dim console glow and the two seated silhouettes remain faintly visible. The camera continues its drift outward until the joined ships dominate the frame. Violet-purple star field stretches infinitely.",
+   "shot_type": "EXTREME WIDE",
+   "speaker": "VIK",
+   "text": "Somebody has to be.",
+   "transition": "CONTINUOUS",
+   "video": {
+    "aspect_ratio": "9:16",
+    "clip": null,
+    "duration_s": 4,
+    "end_frame": "drafts/match-the-spin-v58/assets/b893e724-d8e5-41bc-ab84-af7d69fbf954_openai_batch.png",
+    "frame_note": "continuous take from shot 14: starts on shot 14 (the pipeline prefers the last frame of that shot's clip when it exists) and ends on this shot",
+    "generate_audio": false,
+    "model": "seedance",
+    "prompt": "Camera: on a tripod, an extremely slow push-in of about 5% over the whole clip at constant speed; no pan, no tilt, no zoom, no shake. The joined ships of the Marlowe and derelict ring station recede into the distance. The star field stretches into infinite violet-purple arcs. Through the viewport glass, the dim console glow fades. The two seated silhouettes become smaller and smaller against the vast frame. The docking ring where the ships are joined remains the focal point of the shrinking composition. No new geometry appears; all existing elements recede smoothly. Everyone in frame breathes naturally and blinks once or twice; no other body movement beyond the described action. Vik is talking for the whole clip: lips and jaw move continuously as in natural speech and the face stays visible; everyone else keeps their mouth closed. Keep the framing, faces, costumes and setting exactly as in the image; no new people, no on-screen text.",
+    "resolution": "480p",
+    "start_frame": "drafts/match-the-spin-v58/assets/4b577f1a-7b4e-43e9-95d3-b7f687c6d9e6_openai_batch.png"
+   }
+  }
+ ],
+ "stage": 3,
+ "story": "It's spinning at sixty-eight RPM. [ANA] remains in frame at frame left, her dark silhouette against the viewport. Beyond the scratched glass, the ring station cartwheels past, its broken sections rotating end over end. The camera drifts sideways over her shoulder in a smooth, weightless arc. Low warm instrument light glows below; cool blue space light comes from the viewport. The background is composed in flat cel shading. Then we spin at sixty-eight. The manual says that's impossible. The manual's never been late on rent. If this fails, we die broke. Broke I'm used to. [ANA] and [VIK] in the wide cockpit view. The camera orbits a coffee cup floating near the console. The cup turns slowly. Blue exterior light and warm console glow. The stars stretch into arcs outside. The scene resolves in flat cel shading with hard shadow shapes. [Ana] (screen right, seated at console, gripping armrest, expression alert) and [Vik] (screen left, leaning back, relaxed) in the wide cockpit view. The derelict ring station hangs suddenly still beyond the curved viewport, its broken structure upright and readable. Outside, the stars wheel in complete circles around it. The cockpit warning lamps pulse red. The camera orbits a coffee cup floating near the console. The cup turns slowly. Blue exterior light and warm console glow. The stars stretch into arcs outside. The scene resolves in flat cel shading with hard shadow shapes. Generous headroom above heads. Deep focus keeps station and background sharp. The station’s docking ring swells from a distant shape to fill nearly the entire window. Its corroded metal rim slides slowly across the glass as the two vessels draw together. Blue exterior light sharpens along the cockpit’s curves; the console’s red reflections remain steady below. The viewport fills with the ring's metal structure. No characters in foreground. Three clamp indicators sit in a recessed row beneath the console. The first turns green; the second follows; then the third. Red warning reflections remain around the panel, but the three green lamps stand clean and fixed. A loose cable sways gently beneath the console. The camera is positioned beneath the console looking up. ...Show-off. [Vik] (extreme close-up, face crop from just above hairline to just below shoulders, gripping the console edge, dry grin settling at corner of mouth, eyes locked on Ana). No Ana in frame. The red warning lamps cast harsh shadows across his cheek. Deep focus maintains the blurred viewport background behind the extreme crop. Close-up on Ana's face, lips slightly parted in continued amusement, eyes watching Vik off-screen. Red warning lamp reflections visible in her eyes. The coffee beads on Vik's jaw are visible in the shallow depth of field. Deep focus keeps the console geometry readable behind her. Somebody has to be.",
+ "style": "Late-1990s hand-drawn cel animation for a jazz-noir space western: confident ink linework with varied line weight, flat cel shading with hard shadow shapes, slightly grainy film texture and gentle halation, muted teal, steel and amber palette cut by red warning light, lived-in battered machinery, cinematic widescreen-style compositions in a vertical frame. Not photoreal, not 3D CGI, not chibi.",
+ "title": "Match the Spin",
+ "version": 58,
+ "video": null
+}

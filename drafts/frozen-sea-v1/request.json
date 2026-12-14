@@ -1,0 +1,26 @@
+{
+ "idea_id": "c7e08be9-a1c0-4746-ae98-8b9b2a6d70fd",
+ "title": "The Frozen Sea",
+ "story": "Kafka once said: a book must be the axe for the frozen sea within us.\nMost of us spend our lives keeping the ice perfectly whole.\nWe read only what agrees with us, and call the silence peace.\nFind the thing that breaks you open. Then let it.",
+ "guidance": "One continuous slow camera move at night. A lone young man in a cold, dim apartment, rain on the window, a single desk lamp, an open book. The camera ends by drifting through the window to a frozen lake under moonlight. Quiet, melancholic narration.",
+ "style_pack": {
+  "name": "dark-ink-melancholy",
+  "medium": "Moody graphic illustration with crisp ink line art and flat shading. Deep near-black shadows are rendered as large hard-edged shapes that swallow most of each form, leaving only thin lit edges and small lit planes. Fine grain texture over flat colour fields.",
+  "palette": "near-black blues and charcoal with desaturated slate greys, and one small warm amber accent",
+  "avoid": "soft airbrush gradients, glossy 3D render, photoreal skin, bright saturated colour"
+ },
+ "content_type": "viral short form social media content",
+ "use_character_refs": true,
+ "auto_voices": true,
+ "use_image_grid": true,
+ "upscale_grid_crops": false,
+ "judge_grids": true,
+ "judge_images": false,
+ "image_engine": "openai_batch/gpt-image-2",
+ "duration": 16,
+ "stop_at_stage": 2,
+ "web_research": false,
+ "keyframe_story": true,
+ "gen_video": false,
+ "one_take": true
+}

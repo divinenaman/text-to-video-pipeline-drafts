@@ -1,0 +1,9 @@
+{
+  "name": "ink-anime-hard-light",
+  "medium": "Detailed anime illustration with crisp, clean ink line art and flat cel shading. Shadows are rendered as hard-edged graphic shapes that split every form into sharp lit and shadow planes, with sliced and dappled light shapes across faces, cloth and machinery. Fine texture detail on materials.",
+  "palette": "rich grounded colour; warm light tones set against deep cool blue-black shadow",
+  "avoid": "soft airbrushed gradients, painterly blur, glossy 3D render, photoreal skin",
+  "reference_urls": [
+    "http://localhost:9100/baasha-assets/images/3751c5d1-dc2c-4a5f-b97f-c34999d3a210_styleref_pin_1.jpg"
+  ]
+}
